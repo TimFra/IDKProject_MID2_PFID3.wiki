@@ -1,5 +1,5 @@
 **[[Home]]**
-* [[welcome]]
+* [[Welcome]]
 * [[Concept Description]]
 * [[Group members]]
 
