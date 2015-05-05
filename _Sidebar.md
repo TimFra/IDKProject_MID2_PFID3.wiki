@@ -5,4 +5,4 @@
 
 **[[Grafical Profile]]**
 
-Grafical Profile - Mock-up
+* [[Grafical Profile - Mock-up]]
