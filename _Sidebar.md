@@ -1,7 +1,7 @@
 **[[Home]]**
-* [[Välkommen]]
-* [[Projektuppdrag]]
-* [[Grupper & arbetsuppgifter]]
+* [[Welcome]]
+* [[Concept Description]]
+* [[Group members]]
 
 **[[]]**
 * [[]]
