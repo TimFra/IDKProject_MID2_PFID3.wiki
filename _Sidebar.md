@@ -3,5 +3,5 @@
 * [[Concept Description]]
 * [[Group members]]
 
-**[[Grafic Profile]]**
+**[[Grafical Profile]]**
 
