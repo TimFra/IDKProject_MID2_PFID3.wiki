@@ -1,4 +1,4 @@
-**Concept Description**
+###Concept Description
 Our concept idea revolves around a drawing game where one user is to draw a random object on
 their cellphone while the other participants are supposed to guess what the object is, based on that
 drawing. When a user guesses the correct answer the turns switch and it's now this person turn to
