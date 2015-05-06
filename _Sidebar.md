@@ -6,6 +6,7 @@
 **[[Grafical Profile]]**
 
 * [[Mock-up]]
+* [[Logo & Banner]]
 
 **[[Research Reports]]**
 
