@@ -17,4 +17,4 @@
 
 **[[References]]**
 
-*[[References]]
+* [[References]]
