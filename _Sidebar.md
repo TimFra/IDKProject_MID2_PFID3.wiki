@@ -1,6 +1,6 @@
 **[[Home]]**
 * [[Welcome]]
-* [[Concept Description]]
+* [[Concept description]]
 * [[Group members & group contract]]
 
 **[[Grafical Profile]]**
