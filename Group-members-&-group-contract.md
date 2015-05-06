@@ -1,15 +1,15 @@
 ![](http://i60.tinypic.com/2q3ydxu.png)
 
 ### Members
-Member | Role 
---- | --- | --- | ---
-Amanda Lundius Mörck | ![*Scrum Master*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
-Christian Blom | *Wiki*
-Nellie Östergaard | *Wiki*
-Anton Örnberg | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
-Tim Franzén | *Github Assistant*
-Viktoria Karlsson | *Greatness*
-Oliver Nilsson | ![Kappa](https://lh3.googleusercontent.com/-fKGcb8OtqEg/AAAAAAAAAAI/AAAAAAAAAC4/okPPXnDNLp4/photo.jpg?sz=50 "Kappa")
+Member | Role | Role
+--- | --- | --- | --- |
+Amanda Lundius Mörck | *Scrum Master* | ![*SCRUM MASTER*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
+Christian Blom | *Wiki* |
+Nellie Östergaard | *Wiki* |
+Anton Örnberg | *Github Master* | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
+Tim Franzén | *Github Assistant* |
+Viktoria Karlsson | *Greatness* |
+Oliver Nilsson | Progs |![Kappa](https://lh3.googleusercontent.com/-fKGcb8OtqEg/AAAAAAAAAAI/AAAAAAAAAC4/okPPXnDNLp4/photo.jpg?sz=50 "Kappa")
 
 
 # Group contract
