@@ -15,4 +15,6 @@
 * [[Result]]
 * [[Reflection]]
 
-**[[Refrences]]**
+**[[References]]**
+
+*[[References]]
