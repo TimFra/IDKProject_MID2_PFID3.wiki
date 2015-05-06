@@ -5,7 +5,7 @@ Member | Role | Role
 --- | --- | --- | --- |
 Amanda Lundius Mörck | *Scrum Master* | ![*SCRUM MASTER*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
 Christian Blom | *Wiki* |
-Nellie Östergaard | *Wiki* | ![*Power Nellie*](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/11198437_10153279311007930_165353787_n.jpg?oh=f2a576127044063658a1d3a021b4a43b&oe=554C61BF&__gda__=1431007470_f300999c7322df7ae2fdf83eac4efe9d "Power Nellie!!")
+Nellie Östergaard | *Wiki* | ![*Power Nellie*](http://www.marheavenj.net/milly/collective/joined/bubbles.gif "Power Nellie!!")
 Anton Örnberg | *Github Master* | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
 Tim Franzén | *Github Assistant* |
 Viktoria Karlsson | *Greatness* | ![*Power Vickan*](http://images2.fanpop.com/image/category/www/19169_50_50.jpg "Power Vickan!!")
