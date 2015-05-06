@@ -7,5 +7,5 @@ Nellie Östergaard | *Wiki*
 Anton Örnberg | *Github*
 Tim Franzén | *Github Assistant*
 Viktoria Karlsson | *Greatness*
-Oliver Nilsson | *Epic YOLO*
+Oliver Nilsson | ![Kappa](https://lh3.googleusercontent.com/-fKGcb8OtqEg/AAAAAAAAAAI/AAAAAAAAAC4/okPPXnDNLp4/photo.jpg?sz=50)
 
