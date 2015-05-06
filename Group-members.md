@@ -1,6 +1,6 @@
 ### Members
 Member | Role 
---- | --- | ---
+--- | --- | --- | ---
 Amanda Lundius Mörck | *Scrum Master*
 Christian Blom | *Wiki*
 Nellie Östergaard | *Wiki*
