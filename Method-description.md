@@ -6,8 +6,6 @@ We started our ideation by conducting a brainstorming session (Saffer 2010, 114)
 
 ###Research and benchmarking
 
-###User tests
-
-###User interviews
+###User interviews and usablility test
 
 ###Mock-ups
