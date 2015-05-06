@@ -1,7 +1,7 @@
 ### Members
 Member | Role 
 --- | --- | --- | ---
-Amanda Lundius Mörck | *Scrum Master*
+Amanda Lundius Mörck | ![*Scrum Master*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
 Christian Blom | *Wiki*
 Nellie Östergaard | *Wiki*
 Anton Örnberg | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
