@@ -1,7 +1,7 @@
 ![](http://i60.tinypic.com/2q3ydxu.png)
 
 ### Members
-Member | Role | Role
+Member | Role | Pics
 --- | --- | --- | --- |
 Amanda Lundius Mörck | *Scrum Master* | ![*SCRUM MASTER*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
 Christian Blom | *Wiki* | !["Griffin"](http://eksploratorzy.com.pl/download/file.php?avatar=2834_1391031207.png "Griffin")
