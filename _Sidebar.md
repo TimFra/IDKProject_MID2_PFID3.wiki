@@ -14,7 +14,4 @@
 * [[Method description]]
 * [[Result]]
 * [[Reflection]]
-
-**[[References]]**
-
 * [[References]]
