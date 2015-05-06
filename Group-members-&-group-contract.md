@@ -8,8 +8,8 @@ Christian Blom | *Wiki* |
 Nellie Östergaard | *Wiki* | ![*Power Nellie*](http://www.marheavenj.net/milly/collective/joined/bubbles.gif "Power Nellie!!")
 Anton Örnberg | *Github Master* | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
 Tim Franzén | *Github Assistant* |
-Viktoria Karlsson | *Greatness* | ![*Power Vickan*](http://images2.fanpop.com/image/category/www/19169_50_50.jpg "Power Vickan!!")
 Oliver Nilsson | Github Assistant |![Kappa](https://lh3.googleusercontent.com/-fKGcb8OtqEg/AAAAAAAAAAI/AAAAAAAAAC4/okPPXnDNLp4/photo.jpg?sz=50 "Kappa")
+Viktoria Karlsson | *Greatness* | ![*Power Vickan*](http://images2.fanpop.com/image/category/www/19169_50_50.jpg "Power Vickan!!")
 
 
 # Group contract
