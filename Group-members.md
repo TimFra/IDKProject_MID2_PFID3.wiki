@@ -23,3 +23,11 @@ The goal is to work Monday-Friday 09:00-17:00 with an academic quarter in the mo
 
 We meet every day at 09:15 for a daily scrum meeting. If a team member is late, that team member will communicate that to the rest of the group via WhatsApp. All communication outside of work hours will be through WhatsApp. We will try our hardest to only work between 09:00-17:00 as it is important to have some free time. If anyone has to be somewhere else for some reason, that team member talks to the rest of the team and sees if there is anything he or she can do from home.
 
+### Division of labor
+
+As we are using Scrum the division should come naturally. When it comes to which tasks we are doing, we will try our best to make room for learning new things. If anyone wants to get better at programming, they shall get the chance. If anyone wants to get better at graphics or something else, that chance should be given as well.
+
+###Conflict solutions
+
+To avoid conflicts we will keep an open dialog, address issues and problems straight away and give each other constructive critique. We as a team are working towards the same goal and feel strongly that that is our focus. We are here to work together and help each other. If a problem should occur, we will deal with it in the best way we can by talking openly about it in a professional way. We respect each other and we will treat each other respectfully.
+
