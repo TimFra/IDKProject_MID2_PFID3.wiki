@@ -8,7 +8,7 @@ Christian Blom | *Wiki* |
 Nellie Östergaard | *Wiki* | ![*Power Nellie*](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/11198437_10153279311007930_165353787_n.jpg?oh=f2a576127044063658a1d3a021b4a43b&oe=554C61BF&__gda__=1431007470_f300999c7322df7ae2fdf83eac4efe9d "Power Nellie!!")
 Anton Örnberg | *Github Master* | ![Github-Master](https://i.imgur.com/TuIOITq.jpg "Github General")
 Tim Franzén | *Github Assistant* |
-Viktoria Karlsson | *Greatness* | ![*Power Vickan*](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/11210092_10153279311012930_1812454725_n.jpg?oh=270f099774812844e746cfd9c2e6c92a&oe=554C4D63&__gda__=1431080370_ffab66d35ea8e0f9d8de685fd629673f "Power Vickan!!")
+Viktoria Karlsson | *Greatness* | ![*Power Vickan*](http://images2.fanpop.com/image/category/www/19169_50_50.jpg "Power Vickan!!")
 Oliver Nilsson | Github Assistant |![Kappa](https://lh3.googleusercontent.com/-fKGcb8OtqEg/AAAAAAAAAAI/AAAAAAAAAC4/okPPXnDNLp4/photo.jpg?sz=50 "Kappa")
 
 
