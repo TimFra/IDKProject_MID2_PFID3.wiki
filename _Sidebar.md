@@ -5,7 +5,7 @@
 
 **[[Grafical Profile]]**
 
-* [[Grafical Profile - Mock-up]]
+* [[Mock-up]]
 
 **[[Research Reports]]**
 
