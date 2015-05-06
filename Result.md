@@ -1,4 +1,5 @@
-![](http://i60.tinypic.com/2q3ydxu.png)
+![](https://lh3.googleusercontent.com/ktAur_Jspilx_6Go4y9koh1Fr8mq683LaKBbqhdLGtH9k9YmZ3Eu5HdPK1LzkJYA-EXVUGfEx3ZfZ10=w1520-h1224)
+
 #Result
 
 When we did our usability test we started to ask the testers if they ever played a game like “Draw Something” or “Drawful”. For those who didn’t we explained the concept of the games and most of them could relate them to the famous game “Pictionary”, which is also quite similar to our concept. You could say that our concept is a type of digitalized Pictionary and it will be compatible with a second screen.
