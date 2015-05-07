@@ -15,5 +15,3 @@ By adding interactive components the user will feel submerged into the product.
 * ***Creative***
 
 By allowing the user to freely make there on vision come true, they have the ability to create something wonderful.
-
-![](http://i.imgur.com/UauG5cd.png)
