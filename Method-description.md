@@ -14,3 +14,5 @@ We started our ideation by conducting a brainstorming session (Saffer 2010, 114)
 When we created a mock-up of our eventual UI we decided on using the mock-up app "POPAPP". By also working with Photoshop instead of pen and paper we gave our mock-up a more authentic look and in our minds moved it from a low-fi to a mid-fi prototype, and since it’s an illustrational example without any true functions apart from continuing a path of images we can´t really deem it hi-fi.
 
 The mock-up of the UI is in an continues changeable state and tweaks will eventually be made, this is just an example of how the UI could be in the future.
+
+![](http://i.imgur.com/MmiQW37.png)
