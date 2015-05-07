@@ -1,15 +1,19 @@
 ![](http://i.imgur.com/KiBS8CD.png)
 
-### *P layful
+* ***Playful***
+
 By making the user experience playfulness and enjoyment, they are more prone to happiness.
 
-### * Competitive
+* ***Competitive***
+
 When we imply a sense of competition the user will feel more engaged with the product.
 
-### * Interactive
+* ***Interactive***
+
 By adding interactive components the user will feel submerged into the product.
 
-### * Creative
+* ***Creative***
+
 By allowing the user to freely make there on vision come true, they have the ability to create something wonderful.
 
 ![](http://i.imgur.com/UauG5cd.png)
