@@ -7,7 +7,7 @@
 
 * [[Mock-up]]
 * [[Logo & Banner]]
-
+* [[Design Principles]]
 **[[Research Reports]]**
 
 * [[Introduction]]
