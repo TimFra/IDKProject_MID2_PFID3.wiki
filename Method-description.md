@@ -6,8 +6,6 @@ We started our ideation by conducting a brainstorming session (Saffer 2010, 114)
 
 ###Research and benchmarking
 
-###Feasibility study
-
 ###User interviews and usablility test
 When the concept was decided it was important present it to potential users. We wanted to find out if the concept would work in the context of a university, but also if it would work for the main target group; the students. 
 
