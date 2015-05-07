@@ -2,13 +2,13 @@
 
 #References
 
-IDEO method cards: [51 ways to inspire design]. (2002). Palo Alto: IDEO 
+IDEO method cards: _[51 ways to inspire design]_. (2002). Palo Alto: IDEO 
 
-IDEO. 2009. The Field Guide to Human-Centered Design. 
+IDEO. 2009. _The Field Guide to Human-Centered Design_. 
 
 Müller, Jörg et al. 2010. Requirements and design space for interactive public displays.
-MM '10. Proceedings of the international conference on Multimedia. Pp. 1285-1294. 
+MM '10. _Proceedings of the international conference on Multimedia_. Pp. 1285-1294. 
 DOI=10.1145/1873951.1874203 http://doi.acm.org/10.1145/1873951.1874203
 
-Saffer, Dan (2010). Designing for interaction: creating innovative applications and devices.
+Saffer, Dan (2010). _Designing for interaction: creating innovative applications and devices_.
 2. ed. Berkeley Calif.: New Riders Pub
