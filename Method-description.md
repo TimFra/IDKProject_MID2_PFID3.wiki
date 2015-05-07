@@ -15,5 +15,4 @@ When we created a mock-up of our eventual UI we decided on using the mock-up app
 
 The mock-up of the UI is in an continues changeable state and tweaks will eventually be made, this is just an example of how the UI could be in the future.
 
-![](http://i.imgur.com/MmiQW37.png)
- [_Click here to try the POPAPP (mock-up)_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)
+[![](http://i.imgur.com/MmiQW37.png)  [_Click here to try the POPAPP (mock-up)_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Mock-up)
