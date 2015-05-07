@@ -1,6 +1,7 @@
 ![](http://i.imgur.com/KiBS8CD.png)
 
 #References
+Alami, O. (2015). Firebase.com. _Android Examples - Firebase_. [Online] https://www.firebase.com/docs/android/examples.html (Retrieved 7 May 2015)
 
 IDEO method cards: _[51 ways to inspire design]_. (2002). Palo Alto: IDEO 
 
