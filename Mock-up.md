@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/KiBS8CD.png)
 
-### [_Click here to try the POPAPP (mock-up)_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)
+[_*Click here to try the POPAPP (mock-up)*_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)
 
 ![](http://i.imgur.com/MmiQW37.png) 
 ![](http://i.imgur.com/w0lS0ph.png)
