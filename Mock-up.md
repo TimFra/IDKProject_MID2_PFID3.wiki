@@ -7,7 +7,7 @@ Send feedback to: Christian.blom@live.se
 
 * [_*Click here to try the POPAPP (mock-up)*_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)
 
-![](http://i.imgur.com/mTsNAls.gif)
+![](http://i.imgur.com/1wJ2Ofy.gif)
 
 ------------------------------------
 
