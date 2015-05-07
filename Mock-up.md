@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/KiBS8CD.png)
 
 ### Mock-up
-* This is a illustrational example of how the User Interface of our product could look like, please enjoy the POPAPP prototype. All feedbacks are welcome.
+* This is a illustration example of how the User Interface of our product could look like, please enjoy the POPAPP prototype. All feedbacks are welcome.
 
 Send feedback to: Christian.blom@live.se
 
