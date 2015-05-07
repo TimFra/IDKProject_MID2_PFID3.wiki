@@ -21,7 +21,7 @@ As Saffer says, we used our scenario as a prototype and began every interview wi
 Saffer talks about how designer shouldn’t be judgmental and assume they know the answer beforehand (2010, 88). Saffer also stresses that simple questions can reveal powerful answers (2010, 88).  We had this in mind as we wanted to get the best result possible based on our questions. Instead of leading the testers in some direction we wanted to really get an honest opinion whether this was a good idea or not. It was also important for us to pick both users who had tried playing a similar game as well as potential users who hadn’t, just like IDEO stresses (2002, 17).
 
 
-###Mock-ups
+###Mock-up
 When we created a mock-up of our eventual UI we decided on using "the mock-up app" POPAPP. By also working with Photoshop instead of pen and paper we gave our mock-up a more authentic look and in our minds moved it from a low-fi to a mid-fi prototype, and since it’s an illustrational example without any true functions apart from continuing a path of images we can´t really deem it hi-fi. 
 The mock-up of the UI is in an continues changeable state and tweaks will eventually be made, this is just an example of how the UI could be in the future, many designers feel that the prototyping stage is the design activity (Saffer 2010, 174).    
 
