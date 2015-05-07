@@ -3,7 +3,7 @@
 * [[Concept description]]
 * [[Group members & group contract]]
 
-**[[Grafical Profile]]**
+**[[Graphical Profile]]**
 
 * [[Mock-up]]
 * [[Logo & Banner]]
