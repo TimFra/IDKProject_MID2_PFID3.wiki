@@ -12,6 +12,7 @@
 
 * [[Introduction]]
 * [[Concept description]]
+* [[Feasibility study]]
 * [[Method description]]
 * [[Result]]
 * [[Reflection]]
