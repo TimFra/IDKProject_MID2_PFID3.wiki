@@ -24,8 +24,7 @@ Saffer talks about how designer shouldn’t be judgmental and assume they know t
 
 
 ###Mock-ups
-When we created a mock-up of our eventual UI we decided on using the mock-up app "POPAPP". By also working with Photoshop instead of pen and paper we gave our mock-up a more authentic look and in our minds moved it from a low-fi to a mid-fi prototype, and since it’s an illustrational example without any true functions apart from continuing a path of images we can´t really deem it hi-fi.
-
-The mock-up of the UI is in an continues changeable state and tweaks will eventually be made, this is just an example of how the UI could be in the future.
+When we created a mock-up of our eventual UI we decided on using "the mock-up app" POPAPP. By also working with Photoshop instead of pen and paper we gave our mock-up a more authentic look and in our minds moved it from a low-fi to a mid-fi prototype, and since it’s an illustrational example without any true functions apart from continuing a path of images we can´t really deem it hi-fi. 
+The mock-up of the UI is in an continues changeable state and tweaks will eventually be made, this is just an example of how the UI could be in the future, many designers feel that the prototyping stage is the design activity (Saffer 2010, 174).    
 
 [![](http://i.imgur.com/MmiQW37.png)  [_Click here to try the POPAPP (mock-up)_](https://popapp.in/w/projects/554896360f9391a6528ee169/preview)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Mock-up)
