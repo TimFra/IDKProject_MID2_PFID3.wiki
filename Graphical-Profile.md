@@ -1,1 +1,1 @@
-Grafical Profile 
+Graphical Profile 
