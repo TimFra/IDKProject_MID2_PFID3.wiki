@@ -1,4 +1,4 @@
-![](http://i.imgur.com/KiBS8CD.png)
+
 
 #References
 Alami, O. (2015). Firebase.com. _Android Examples - Firebase_. [Online] https://www.firebase.com/docs/android/examples.html (Accessed 2015-05-07)
