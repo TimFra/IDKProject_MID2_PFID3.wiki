@@ -1,5 +1,7 @@
 ### Final logo & banner
+
 After a hunanomes voted we decided on having the logo and banner below.
+
 ![](http://i.imgur.com/oVLG5Rj.png)
 
 ![](http://i.imgur.com/sB4ZR6W.png)
