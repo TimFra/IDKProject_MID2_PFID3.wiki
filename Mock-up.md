@@ -4,4 +4,4 @@
 
 [![](http://i.imgur.com/GvlJICS.png)](http://i.imgur.com/GvlJICS.png)
 
-* Click on the image to see full size.
+* _**Click on the image to see full size.**_
