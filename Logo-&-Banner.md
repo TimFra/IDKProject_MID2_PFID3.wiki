@@ -20,7 +20,7 @@ After a hunanomes voted we decided on having the logo and banner below.
 ![](http://i.imgur.com/CtjUBWL.png)
 
 ![](http://i.imgur.com/hzC8J4W.png)
-
+----------------------
 ![](http://i.imgur.com/w0xQ98Z.png) ![](http://i.imgur.com/roEDRgR.png)
 
 ![](http://i.imgur.com/7agE62q.png) ![](http://i.imgur.com/wzVGTiE.png)
