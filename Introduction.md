@@ -1,4 +1,4 @@
-
+![](http://i.imgur.com/oVLG5Rj.png)
 #Introduction
 
 For this project we are working with a concept that includes an interactive public display as well as one or more 2nd screens. When designing for multiple screens and public interaction, there are some things to consider. Like Müller et al. (2010) stresses, the public display should capture the attention of people who might be interested but be sure to not annoy people who might not be.
