@@ -4,6 +4,8 @@
 ###Brainstorming
 We started our ideation by conducting a brainstorming session (Saffer 2010, 114) with the purpose of generating as many ideas as possible as a group. After that, we found that we had two concepts that we all really liked. To decide which one to work on we voted on the one we liked the most out of those two. The concept that got the most votes was “Draw Something”. To further develop our concept we decided to conduct an individual brainstorming session as well, to give ourselves a chance to contribute more and develop new ideas over time (Saffer 2010, 118). This combination worked really well for us and allowed us to get started quite quickly.
 
+![](http://i.imgur.com/Dfw2AV1.jpg)
+
 ###Research and benchmarking
 After deciding on the concept “DrawStuff” (working title) we started researching existing drawing game applications for 2nd screens. We came across a game called “Draw Something” (Google Play, 2015), a multiplayer game where two players challenges each other. One of them gets to draw a word that’s given to them randomly, and the other person gets to guess what the first person drew. The game takes place on either a smartphone or a tablet of some kind. Furthermore, the players can challenge their friends through finding them on Facebook or Twitter.
 
