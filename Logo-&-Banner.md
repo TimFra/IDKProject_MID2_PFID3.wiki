@@ -1,6 +1,6 @@
 ### Final logo & banner
 
-After unanimous voting we decided on having the logo and banner below.
+* After unanimous voting we decided on having the logo and banner below.
 
 ![](http://i.imgur.com/oVLG5Rj.png)
 
