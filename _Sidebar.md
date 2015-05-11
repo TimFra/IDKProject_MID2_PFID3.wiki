@@ -1,15 +1,15 @@
-**[[Home]]**
+**Home**
 * [[Welcome]]
 * [[Concept description]]
 * [[Group members & group contract]]
 
-**[[Graphical Profile]]**
+**Graphical Profile**
 
 * [[Mock-up]]
 * [[Logo & Banner]]
 * [[Design Principles]]
 
-**[[Research Reports]]**
+**Research Reports**
 
 * [[Introduction]]
 * [[Concept description]]
