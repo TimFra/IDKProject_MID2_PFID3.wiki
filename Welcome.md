@@ -2,6 +2,6 @@
 
 ### Welcome
 
-We are students at MAH (Malmö högskola) who are doing a project for our courses Pfi3 & Mi2.
+We are students at MAH (Malmö högskola) who are doing a project for our courses Pfi3 & Mi2, where we focus on sencondary screen-use (A bigger main screen & mobile screen as secondary).
 
 [![](http://i.imgur.com/FNj5z49.jpg)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Group-members-%26-group-contract)
