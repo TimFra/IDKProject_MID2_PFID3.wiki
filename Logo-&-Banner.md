@@ -21,8 +21,11 @@ After a hunanomes voted we decided on having the logo and banner below.
 ![](http://i.imgur.com/gGQvSLa.png) ![](http://i.imgur.com/JR2KJX7.png) 
 
 ![](http://i.imgur.com/zzEtVlT.png) ![](http://i.imgur.com/UQXT7ij.png)
+
 ---------------------------------
-### Previous alternative 
+
+### Previous alternatives 
+
 ![](http://i.imgur.com/KiBS8CD.png)
 
 ![](http://i.imgur.com/Mr7uPSD.png)
