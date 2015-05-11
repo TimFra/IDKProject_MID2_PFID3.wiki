@@ -1,4 +1,4 @@
-
+![](http://i.imgur.com/oVLG5Rj.png)
 
 # Feasibility Study & Benchmarking
 
