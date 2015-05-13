@@ -2,7 +2,7 @@
 ### Members
 Member | Role | A.k.a
 --- | --- | --- | --- |
-Amanda Lundius Mörck | *Scrum Master* | ![*SCRUM MASTER*](https://i.imgur.com/4RU2aC6.jpg "Dear Leader")
+Amanda Lundius Mörck | *Scrum Master* | ![*SCRUM MASTER*](https://i.imgur.com/gzkGvrV.jpg "Dear Leader")
 Christian Blom | *Wiki Master* | !["Griffin"](http://eksploratorzy.com.pl/download/file.php?avatar=2834_1391031207.png "Griffin")
 Nellie Östergaard | *Wiki Assistant* | ![*Power Nellie*](http://www.marheavenj.net/milly/collective/joined/bubbles.gif "Power Nellie!!")
 Viktoria Karlsson | *Wiki Assistant* | ![*Power Vickan*](http://images2.fanpop.com/image/category/www/19169_50_50.jpg "Power Vickan!!")
@@ -32,4 +32,3 @@ As we are using Scrum the division should come naturally. When it comes to which
 ###Conflict solutions
 
 To avoid conflicts we will keep an open dialog, address issues and problems straight away and give each other constructive critique. We as a team are working towards the same goal and feel strongly that that is our focus. We are here to work together and help each other. If a problem should occur, we will deal with it in the best way we can by talking openly about it in a professional way. We respect each other and we will treat each other respectfully.
-
