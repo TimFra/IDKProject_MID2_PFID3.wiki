@@ -2,7 +2,7 @@
 
 ### Mock-up
 
-![](http://i.imgur.com/UjQ71cY.png) [_Click here to try the POPAPP (updated mock-up)_] (https://popapp.in/w/projects/554c7a9d5556c900536e1345/preview/554f6928cf08f42632a3681c)
+* [_Click here to try the POPAPP (updated mock-up)_] (https://popapp.in/w/projects/554c7a9d5556c900536e1345/preview/554f6928cf08f42632a3681c)
 
 [![](http://i.imgur.com/GvlJICS.png)](http://i.imgur.com/GvlJICS.png)
 
