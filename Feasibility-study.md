@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/oVLG5Rj.png)
 
-# Feasibility Study & Benchmarking
+## Feasibility Study & Benchmarking
 
 ###Introduction
 After deciding on a concept, we had to find out if it was feasible for us to create. We knew that, after watching Lars lecture where he moved a dot on the first panel, he might have some code that we could use. 
