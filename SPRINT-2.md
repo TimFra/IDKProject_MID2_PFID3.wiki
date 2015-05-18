@@ -3,7 +3,7 @@
 # Benchmarking
 * **Updated benchmarking for UX research**
 
-* **_SPRINT 2 18-22 May 2015_**
+* **SPRINT 2 18-22 May 2015**
 
 ## RitaGissa
 [![](http://i.imgur.com/DwET5aY.png)](http://i.imgur.com/DwET5aY.png)
