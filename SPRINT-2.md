@@ -2,7 +2,7 @@
 # Summary
 As the game applications below illustrates there is a strong correlation with bright colors and child themed styles. The games in general feels interactive as it should and was all-in-all a lot of fun.  Some games was meant for single player only, but this also gave us good feedback of how a systems lifecycle works.  
  
-But since our game will be played by several people at the same time we focused on multiplayer interaction within draw & guessing games
+But since our game will be played by several people at the same time we focused on multiplayer interaction within draw & guessing games.
 
 The meaning of this research were to get a perspective on how similar application as our own worked in terms of navigation and indication of the correct answer. One of our goal with this research were also to get an insight of how a chat function could be displayed and used. 
 
