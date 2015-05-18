@@ -1,7 +1,7 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
 # Result and Conclusion
  
-The meaning of this research were to get a perspective on how similar application as our own worked in terms of navigation and indication of the correct answer. One of our goal with this research were to get an insight of how a chat function could be displayed and used. 
+The meaning of this research was to get an idea of how similar applications worked in terms of navigation and indication of correct guesses. One of our goal with this research were also to get an insight of how a chat function could be displayed and used. 
 
 As the game applications below illustrates there is a strong correlation with bright colors and child themed styles.   Some games was meant for single player, which gave us good feedback of how a systems lifecycle works even though our game was meant for multiplayers. In general the home screen on the games were simple, most of them had one or two button to chose from where one were for playing and one for settings. There were few steps throughout the game sessions, you got the starter screen, guesser screen and to indicate the correct answer, almost all of the game had a type of overlay to mark down you answer were correct and gave you an option to continue. When one session was done you got sent back to the home screen. 
 
