@@ -2,7 +2,10 @@
 
 #Sprint 2 (18 may 2015-22 may 2015)
 
-## Benchmarking
+###Introduction 
+When discussing our game logic we decided to do some more benchmarking. We looked up other drawing games and researched how they move their players along in the game. Below you can take part of which games we looked at and what our conclusion was.
+
+### Benchmarking
 * **Updated benchmarking for UX research**
 
 ### RitaGissa
