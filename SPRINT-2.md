@@ -4,6 +4,8 @@ As the game applications below illustrates there is a strong correlation with br
  
 But since our game will be played by several people at the same time we focused on multiplayer interaction within draw & guessing games
 
+The meaning of this research were to get a perspective on how similar application as our own worked in terms of navigation and indication of the correct answer. One of our goal with this research were also to get an insight of how a chat function could be displayed and used. 
+
 # Benchmarking
 * **Updated benchmarking for UX research**
 
