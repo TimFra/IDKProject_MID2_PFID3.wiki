@@ -1,5 +1,6 @@
 ![](http://i.imgur.com/oVLG5Rj.png)
------------------------
+
+## Design Principles
 
 * ***Playful***
 
