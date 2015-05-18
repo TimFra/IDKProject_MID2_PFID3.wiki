@@ -1,6 +1,6 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
 
-#Concept Description
+## Concept Description
 
 Our concept revolves around the idea of a digitalized Pictionary. The thought is that we have one drawer and multiple guessers. The drawer will receive a word, which they will have to portray by drawing directly on their mobile or tablet screen. At the same time the drawing will be shown on the public screen for people to see. From the moment the drawer starts to interact the other participants can start guessing. They will see the drawing come to life in real-time. The guesser will be able to make their guess with help from the pre-decided letters. Every answer will be shown on the public display as a scrolling list next to the drawing, and the right answer will be well announced on the screen.
  
