@@ -2,6 +2,7 @@
 
 #Sprint 1
 
+###Summary
 During Sprint 1 we had already produced a functional drawing application and a functional chat application. We therefor started Sprint 1 with merging the two applications in to one project. 
 
 When that was done, we created small items in our Sprint Backlog that had to do with the XML-files (the UI). Our goal was to have a functioning application where you could draw or guess from your smartphone and see the results on a public display. That is what we produced. We also made that presentable by adding some colors based on the mock-ups. However, this will be imrpoved during Sprint 2.
