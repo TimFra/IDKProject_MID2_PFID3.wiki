@@ -14,11 +14,11 @@ Picture 1: The current start screen shown on the Android Studio emulator togethe
 
 It's a working drawing game where one person can draw while multiple people can make guesses. When one person guesses the right word that person wins the game. 
 
-![] (http://i.imgur.com/p9COPeq.png)
+![] (http://i.imgur.com/mXF6AEO.png)
 
 Picture 2: The drawing screen as it looks now.
 
-![] (http://i.imgur.com/35M4PhT.png)
+![] (http://i.imgur.com/fkC9TZs.png)
 
 Picture 3: The guessing screen as it looks now.
 When a person makes a guess it shows in the chat on the public screen.
