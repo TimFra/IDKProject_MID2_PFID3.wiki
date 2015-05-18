@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/oVLG5Rj.png)
 
 ## Design Principles
-
+----------------------
 * ***Playful***
 
 By making the user experience playfulness and enjoyment, they are more prone to happiness.
