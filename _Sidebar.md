@@ -23,5 +23,5 @@
 
 * [[SPRINT 1]]
 * [[SPRINT 2]]
-* [[SPRING 3]]
+* [[SPRINT 3]]
 * [[SPRINT 4]]
