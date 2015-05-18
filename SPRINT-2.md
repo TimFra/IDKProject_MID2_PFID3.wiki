@@ -12,7 +12,7 @@ When trying the chat functions in the games, we noticed how easy it was to write
 
 The starter screen we have at the moment is, as well as the games we tried, very simple and straight forward. After doing some research we feel that this is something to keep because we want to keep the application easy and quick. One of the main goals with this research was to find out how other games handle the indication of the correct answer and to the changing of the screens. As we previously mentioned, the other games used an overlay layout and this feels like the right thing to use for our game as well, because of the simplicity of it when changing screens. 
 
-The conclusion we got to by the research on different chats in drawing games were that it was well used and fun to use. To think about though were that because we use the chat as an answer thing, the screen should in someway hold up or reveal the answer for a while so everyone can see the right answer before moving on. It's important to have a delay on the screen when correct answer is given to not upset users if they missed the answer. 
+The conclusion we got by conducting the research on the different chat functions in the drawing games was that it was fun to use and that it worked well. The screen should however reveal the answer for a while so everyone can see the right answer before moving on in the game. It's important to have a delay on the screen when the correct answer is given to not upset users if they missed the answer. 
 
 
 
