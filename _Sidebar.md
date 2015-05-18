@@ -1,20 +1,20 @@
 **Home**
 * [[Welcome]]
-* [[Concept description]]
-* [[Group members & group contract]]
+* [[Concept description (SPRINT 1)]]
+* [[Group members & group contract (SPRINT 1)]]
 
 **Graphical Profile**
 
-* [[Mock-up]]
-* [[Logo & Banner]]
-* [[Design Principles]]
+* [[Mock-up (SPRINT 1)]]
+* [[Logo & Banner (SPRINT 1)]]
+* [[Design Principles (SPRINT 1)]]
 
 **Research Reports**
 
-* [[Introduction]]
-* [[Concept description]]
-* [[Feasibility study]]
-* [[Method description]]
-* [[Result]]
-* [[Reflection]]
+* [[Introduction (SPRINT 1)]]
+* [[Concept description (SPRINT 1)]]
+* [[Feasibility study (SPRINT 1)]]
+* [[Method description (SPRINT 1)]]
+* [[Result (SPRINT 1)]]
+* [[Reflection (SPRINT 1)]]
 * [[References]]
