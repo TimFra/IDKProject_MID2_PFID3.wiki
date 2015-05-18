@@ -1,14 +1,17 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
-# Summary
-As the game applications below illustrates there is a strong correlation with bright colors and child themed styles. The games in general feels interactive as it should and was all-in-all a lot of fun.  Some games was meant for single player only, but this also gave us good feedback of how a systems lifecycle works.  
+# Result and Conclusion
  
-But since our game will be played by several people at the same time we focused on multiplayer interaction within draw & guessing games.
-
 The meaning of this research were to get a perspective on how similar application as our own worked in terms of navigation and indication of the correct answer. One of our goal with this research were also to get an insight of how a chat function could be displayed and used. 
 
-In general the starter screen on the games were very simplified, most of them had on or two button to chose from where one were for playing and one for settings. There were a few steps throughout the game sessions, you got the starter screen then guesser screen and to indicate the correct answer, almost all of the game had a type of overlay to mark down you guessed right and also gave you an option to continue. 
+As the game applications below illustrates there is a strong correlation with bright colors and child themed styles.   Some games was meant for single player only, but this also gave us good feedback of how a systems lifecycle works. In general the starter screen on the games were very simple, most of them had one or two button to chose from where one were for playing and one for settings. There were a few steps throughout the game sessions, you got the starter screen, guesser screen and to indicate the correct answer, almost all of the game had a type of overlay to mark down you guessed right and also gave you an option to continue. When one session was done you got send back to the starter screen. 
 
-When trying out the chat functions in the games who had one we noticed it were easy to write something that was sent to the other players. 
+When trying out the chat functions in the games who had one we noticed it were easy to write something that was sent to the other players. In one of the game the chat were a bit to fast in changing screens when someone guessed right. When the correct answer was sent you directly got sent to a new drawing screen and you didn't always get the chance to see the right answer. 
+
+The starter screen we have at the moment is as well as the games we tried very simply and straight forward, as we done our research we feel that this is something to keep because we want to keep the application easy and fast. One of the main goal with this research were to find out how other games handle the indication of the correct answer and to the changing of the screens. As previous mention the other games used an overlay layout and this feels like the right thing to use for our game as well because the simplicity of it when changing screens. 
+
+The conclusion we got to by the research on different chats in drawing games were that it was well used and fun to use. To think about though were that because we use the chat as an answer thing, the screen should in someway hold up or reveal the answer for a while so everyone can see the right answer before moving on. It's important to not change screens to fast because the change of missing the correct answer on something you tried to guess at can be very annoying for the users. 
+
+
 
 # Benchmarking
 * **Updated benchmarking for UX research**
