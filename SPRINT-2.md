@@ -18,7 +18,7 @@ The conclusion we got to by the research on different chats in drawing games wer
 
 
 
-# Benchmarking
+## Benchmarking
 * **Updated benchmarking for UX research**
 
 * **SPRINT 2 18-22 May 2015**
