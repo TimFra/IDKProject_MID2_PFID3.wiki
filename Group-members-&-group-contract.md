@@ -12,7 +12,7 @@ Oliver Nilsson | Github Assistant |![Kappa](https://lh3.googleusercontent.com/-f
 
 
 
-# Group contract
+## Group contract
 
 ### Ambition level
 The ambition level in the team is high. We all agree that, to keep up a good work ethic and a good energy within the team, we need to make sure that everyone is feeling included. We have decided to keep an open dialog at all times, to problem solve together and to have fun within the team. To make this happen we have decided to help each other when needed and to pep each other if someone seems to be having a bad day. It is important to celebrate when we have done well, as well as give each other constructive feedback throughout the project. Furthermore, it is always okay to ask for help as everyone is open to switch tasks and learn something new. We will try to make room for people to get better at something of their choice.
