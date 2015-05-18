@@ -6,6 +6,7 @@ During Sprint 1 we had already produced a functional drawing application and a f
 
 When that was done, we created small items in our Sprint Backlog that had to do with the XML-files (the UI). Our goal was to have a functioning application where you could draw or guess from your smartphone and see the results on a public display. That is what we produced. We also made that presentable by adding some colors based on the mock-ups. However, this will be imrpoved during Sprint 2.
 
+###Sprint 1 Demo
 ![] (http://i.imgur.com/xCIkrAF.png)
 
 Picture 1: The current start screen shown on the Android Studio emulator together with the public screen shown from Eclipse. This is what we presented at the Sprint 1 Demo.
