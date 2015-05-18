@@ -31,3 +31,5 @@ The starter screen in this application is simple, you have two different choices
 ## Wow Animal Guess
 
 [![](http://i.imgur.com/DrOGbxz.jpg)](http://i.imgur.com/DrOGbxz.jpg)
+
+In this game the first screen only gives you one option, which is to play. When you pushed the play button you are getting send to the guesser screen. In this game you get a overlayout when the correct word is written and this screen will tell you that you were right and also give you option to share on different social media. There is also a button to continue and when you pushed that one you will be send to next guesser screen.
