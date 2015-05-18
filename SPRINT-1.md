@@ -15,8 +15,6 @@ During Sprint 1 we also voted on the graphical profile that we wanted to work wi
 ###Mock-Up
 ![] (http://i.imgur.com/UjQ71cY.png)
 
-Work in progress.
-
 ###Sprint 1 Demo
 ![] (http://i.imgur.com/xCIkrAF.png)
 
