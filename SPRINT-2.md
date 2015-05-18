@@ -27,3 +27,7 @@ The first screen on this app is a login where you choose your username and your 
 [![](http://i.imgur.com/hHaVOUX.jpg)](http://i.imgur.com/hHaVOUX.jpg)
 
 The starter screen in this application is simple, you have two different choices either you can push play or settings. If you chose to play you're going to be sent to the guessing page where it will appear different pictures and you can start guessing. When you guesses right there will be an overlay screen to indicate that you were right and you there is only one button (continue) where you have to push to get to the next guessing screen.
+
+## Wow Animal Guess
+
+[![](http://i.imgur.com/DrOGbxz.jpg)](http://i.imgur.com/DrOGbxz.jpg)
