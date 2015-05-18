@@ -12,7 +12,7 @@ The first screen on this app is a login where you choose your username and your 
 
 # Draw and Guess
 
-[![](http://i.imgur.com/Cq7aNb3.png)](http://i.imgur.com/Cq7aNb3.png)
+[![](http://i.imgur.com/XZFpNQU.png)](http://i.imgur.com/XZFpNQU.png)
 
 # Draw N Guess
 
