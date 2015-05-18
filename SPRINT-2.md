@@ -16,13 +16,13 @@ The first screen on this app is a login where you choose your username and your 
 ## Draw and Guess
 
 [![](http://i.imgur.com/XZFpNQU.png)](http://i.imgur.com/XZFpNQU.png)
-This game application is made by OpenMyGame and is based upon a player drawing and then multiple players gessing on the word, the first player that guess the right word wins. This is all within a chat function and what i could see there is no penalty for guessing wrong or just chatting within the chat window. The rolls seem to be randomized and as a drawer you get a 10 second window to embrace the word that you should illustrate.
+This game application is made by OpenMyGame and is based upon a player drawing and then multiple players gessing on the word, the first player that guess the right word wins. This is all within a chat function and what i could see there is no penalty for guessing wrong or just chatting within the chat window. The rolls seem to be randomized and as a drawer you get a 10 second window to embrace the word that you should illustrate. This game was in need of alot of tweaks and updates, it didnt really feel as natural as some other similar games.
 
 ### Draw N Guess
 
  [![](http://i.imgur.com/m9pJG5Z.jpg)](http://i.imgur.com/m9pJG5Z.jpg)
 
-Draw N Guess is a game made by TIME PLUS Q and like Draw and Guess its based on a multiplayer guessing system within a chat function, but the difference with this game is that there is a lower time limit to guess the word and also lines that illustrate how many letters the word/words contain e.g _ _ _ _ _. 
+Draw N Guess is a game made by TIME PLUS Q and like Draw and Guess its based on a multiplayer guessing system within a chat function, but the difference with this game is that there is a lower time limit to guess the word and also lines that illustrate how many letters the word/words contain e.g _ _ _ _ _. WHen the game session ends all the players reseted and a new game starts with a new randomized drawer. It felt very natural and was very fun.
 
 ## Drawing Trivia
 
