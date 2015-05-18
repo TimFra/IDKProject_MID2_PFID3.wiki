@@ -2,7 +2,7 @@
 
 # Result
 
-## Interviews
+### Interviews
 When we did our usability test we started to ask the testers if they ever played a game like “Draw Something” or “Drawful”. For those who didn’t we explained the concept of the games and most of them could relate them to the famous game “Pictionary”, which is also quite similar to our concept. You could say that our concept is a type of digitalized Pictionary and it will be compatible with a second screen.
  
 To summarize the users opinions of the concept a lot of them were open to playing the game and thought it was a good and entertaining concept. Almost everyone would consider using it if they were giving the opportunity. An essential question for us were if people felt comfortable enough drawing on a public display or wall in front of a large number of people. The result was that the participant didn’t mind doing this in public but it had to be when many students were around. If there would only be  a small number of people, the participant felt more hesitant to be a part of the game, they said they would feel less comfortable and more exposed.
