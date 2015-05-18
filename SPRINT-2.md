@@ -1,6 +1,6 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
 # Summary
-As the game applications below illustrates there is a strong colorations with bright colors and childish themed styles. The games in general feels interactive as it should and was all in all a lot of fun.  Some games was meant for single player only but also gave us good feedback of how a systems lifecycle works.  
+As the game applications below illustrates there is a strong colorations with bright colors and child themed styles. The games in general feels interactive as it should and was all in all a lot of fun.  Some games was meant for single player only but also gave us good feedback of how a systems lifecycle works.  
  
 But since our game will be played by several people at the same time we focused on multiplayer interaction within draw & guessing games
 
