@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/oVLG5Rj.png)
-#Reflection
+###Reflection
 
 The main thing we got from our research was that we should have pre-decided words to draw. We decided to incorporate this for the ones who lacked a sense of imagination and to make the game more of a challenge. Deciding word for the players would get more people to be comfortable with drawing and joining the game, and it would also make it harder for the one who draws to not only do easy paintings. On the other hand this didn’t apply for the guesses. Here we chose to stick with the idea of having letters to choose from and creating a word from them. The optimal thing for us would be to be able to write the words completely on our own but that would make it difficult to sort out the right answer because of misspellings and such.
  
