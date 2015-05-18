@@ -6,6 +6,10 @@ But since our game will be played by several people at the same time we focused 
 
 The meaning of this research were to get a perspective on how similar application as our own worked in terms of navigation and indication of the correct answer. One of our goal with this research were also to get an insight of how a chat function could be displayed and used. 
 
+In general the starter screen on the games were very simplified, most of them had on or two button to chose from where one were for playing and one for settings. There were a few steps throughout the game sessions, you got the starter screen then guesser screen and to indicate the correct answer, almost all of the game had a type of overlay to mark down you guessed right and also gave you an option to continue. 
+
+When trying out the chat functions in the games who had one we noticed it were easy to write something that was sent to the other players. 
+
 # Benchmarking
 * **Updated benchmarking for UX research**
 
