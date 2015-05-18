@@ -16,6 +16,7 @@ The first screen on this app is a login where you choose your username and your 
 ## Draw and Guess
 
 [![](http://i.imgur.com/XZFpNQU.png)](http://i.imgur.com/XZFpNQU.png)
+This game application is made by OpenMyGame and is based upon a player drawing and then multiple players gessing on the word, the first player that guess the right word wins. This is all within a chat function and what i could see there is no penalty for guessing wrong or just chatting within the chat window. The rolls seem to be randomized and as a drawer you get a 10 second window to embrace the word that you should illustrate.
 
 ### Draw N Guess
 
