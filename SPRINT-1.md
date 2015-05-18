@@ -1,6 +1,6 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
 
-#Sprint 1
+#Sprint 1 150511-150513
 
 ###Summary
 During Sprint 1 we had already produced a functional drawing application and a functional chat application. We therefor started Sprint 1 with merging the two applications in to one project. 
