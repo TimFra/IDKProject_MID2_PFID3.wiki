@@ -9,7 +9,7 @@ The first screen is simple and contains different options either if you want to 
 
 ## GASLite
 
-[![] (http://i.imgur.com/h4qfgk0.jpg)](http://i.imgur.com/h4qfgk0.jpg)
+[![] (http://i.imgur.com/P3tV2oe.jpg)](http://i.imgur.com/P3tV2oe.jpg)
 
 The first screen on this app is a login where you choose your username and your avatar. When you have chosen these you get re-directed to as server screen where you connect to one of them which is available. Once you have picked one your game starts and you get the option wether you want to draw or just guess. If you want to draw you get a place in the draw line. The player which is first in line then starts drawing and the other participants then guesses in a chat function. If someone guesses the correct answer they get points, as well as the one drawing. When it's your turn to draw you get a word which you are to start drawing.
 
