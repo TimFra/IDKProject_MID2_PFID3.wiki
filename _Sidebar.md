@@ -22,6 +22,5 @@
 **SPRINTS**
 
 * [[SPRINT 1]]
-* [[Results]]
 * [[SPRINT 2]]
 * [[SPRING 3]]
