@@ -13,4 +13,4 @@
 
 [![](http://i.imgur.com/hc86xBX.jpg)](http://i.imgur.com/hc86xBX.jpg)
 
-[![](http://i.imgur.com/UTbpV0Q.jpg)](http://i.imgur.com/UTbpV0Q.jpg)
+
