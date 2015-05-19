@@ -11,7 +11,7 @@
 
 #Public Screen
 
-[![](http://i.imgur.com/hc86xBX.jpg)](http://i.imgur.com/hc86xBX.jpg)
+[![](http://i.imgur.com/0SyLQbU.jpg)](http://i.imgur.com/0SyLQbU.jpg)
 
 [![](http://i.imgur.com/h89mXbI.jpg)](http://i.imgur.com/h89mXbI.jpg)
 
