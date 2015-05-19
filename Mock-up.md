@@ -10,4 +10,4 @@
 
 
 #Public Screen
-[http://i.imgur.com/mWtk0Qe.jpg](![](http://i.imgur.com/mWtk0Qe.jpg))
+[![](http://i.imgur.com/mWtk0Qe.jpg)](http://i.imgur.com/mWtk0Qe.jpg)
