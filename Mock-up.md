@@ -9,7 +9,7 @@
 * _**Click on the image to see full size.**_
 
 
-#Public Screen
+###Public Screen
 
 [![](http://i.imgur.com/0SyLQbU.jpg)](http://i.imgur.com/0SyLQbU.jpg)
 
