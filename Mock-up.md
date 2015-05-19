@@ -12,4 +12,4 @@
 #Public Screen
 [![](http://i.imgur.com/h89mXbI.jpg)](http://i.imgur.com/h89mXbI.jpg)
 
-[![](http://i.imgur.com/FfYwSAK.jpg)](http://i.imgur.com/FfYwSAK.jpg)
+[![](http://i.imgur.com/UTbpV0Q.jpg)](http://i.imgur.com/UTbpV0Q.jpg)
