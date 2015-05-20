@@ -20,30 +20,30 @@ This task flow shows how the game logic is set and how every decision correspond
 
 The first screen is simple and contains different options either if you want to start a new game with someone or continue playing with someone you already are in a current session with. If you choose to play the next screen shows the different words you can draw with then sends you to the drawing screen. To indicate that your finish with the drawing you get a popup notification where you can either accept or decline. The first session is then done and you get brought back to the first screen again. 
 
-### GASLite (Multiplayer)
+#### GASLite (Multiplayer)
 
 [![] (http://i.imgur.com/P3tV2oe.jpg)](http://i.imgur.com/P3tV2oe.jpg)
 
 The first screen on this app is a login where you choose your username and your avatar. When you have chosen these you get re-directed to as server screen where you connect to one of them which is available. Once you have picked one your game starts and you get the option wether you want to draw or just guess. If you want to draw you get a place in the draw line. The player which is first in line then starts drawing and the other participants then guesses in a chat function. If someone guesses the correct answer they get points, as well as the one drawing. When it's your turn to draw you get a word which you are to start drawing.
 
-### Draw and Guess
+#### Draw and Guess
 
 [![](http://i.imgur.com/XZFpNQU.png)](http://i.imgur.com/XZFpNQU.png)
 This game application is made by OpenMyGame and is based upon a player drawing and then multiple players gessing on the word, the first player that guess the right word wins. This is all within a chat function and what i could see there is no penalty for guessing wrong or just chatting within the chat window. The rolls seem to be randomized and as a drawer you get a 10 second window to embrace the word that you should illustrate. This game was in need of alot of tweaks and updates, it didnt really feel as natural as some other similar games.
 
-### Draw N Guess
+####Draw N Guess
 
  [![](http://i.imgur.com/m9pJG5Z.jpg)](http://i.imgur.com/m9pJG5Z.jpg)
 
 Draw N Guess is a game made by TIME PLUS Q and like Draw and Guess its based on a multiplayer guessing system within a chat function, but the difference with this game is that there is a lower time limit to guess the word and also lines that illustrate how many letters the word/words contain e.g _ _ _ _ _. WHen the game session ends all the players reseted and a new game starts with a new randomized drawer. It felt very natural and was very fun.
 
-### Drawing Trivia
+#### Drawing Trivia
 
 [![](http://i.imgur.com/hHaVOUX.jpg)](http://i.imgur.com/hHaVOUX.jpg)
 
 The starter screen in this application is simple, you have two different choices either you can push play or settings. If you chose to play you're going to be sent to the guessing page where it will appear different pictures and you can start guessing. When you guesses right there will be an overlay screen to indicate that you were right and you there is only one button (continue) where you have to push to get to the next guessing screen.
 
-### Wow Animal Guess
+#### Wow Animal Guess
 
 [![](http://i.imgur.com/DrOGbxz.jpg)](http://i.imgur.com/DrOGbxz.jpg)
 
