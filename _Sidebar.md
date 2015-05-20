@@ -2,7 +2,7 @@
 * [[Welcome]]
 * [[Concept description]]
 * [[Group members & group contract]]
-
+* [[Game logic]]
 **Graphical Profile**
 
 * [[Mock-up]]
