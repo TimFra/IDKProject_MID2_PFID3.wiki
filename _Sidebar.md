@@ -2,7 +2,7 @@
 * [[Welcome]]
 * [[Concept Description]]
 * [[Group members & group contract]]
-* [[Game logic]]
+* [[Game Logic]]
 
 **Graphical Profile**
 
@@ -13,9 +13,9 @@
 **Research Reports**
 
 * [[Introduction]]
-* [[Concept description]]
+* [[Concept Description]]
 * [[Feasibility study]]
-* [[Method description]]
+* [[Method Description]]
 * [[Result]]
 * [[Reflection]]
 * [[References]]
