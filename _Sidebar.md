@@ -1,6 +1,6 @@
 **Home**
 * [[Welcome]]
-* [[Concept description]]
+* [[Concept Description]]
 * [[Group members & group contract]]
 * [[Game logic]]
 
