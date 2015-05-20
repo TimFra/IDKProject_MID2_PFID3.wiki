@@ -34,19 +34,19 @@ This game application is made by "OpenMyGame" and is based on a player drawing a
 
  [![](http://i.imgur.com/m9pJG5Z.jpg)](http://i.imgur.com/m9pJG5Z.jpg)
 
-Draw N Guess is a game made by TIME PLUS Q and like Draw and Guess its based on a multiplayer guessing system within a chat function, but the difference with this game is that there is a lower time limit to guess the word and also lines that illustrate how many letters the word/words contain e.g _ _ _ _ _. WHen the game session ends all the players reseted and a new game starts with a new randomized drawer. It felt very natural and was very fun.
+Draw N Guess is a game made by "TIME PLUS Q" and like "Draw and Guess" it's based on a multiplayer guessing system within a chat function, but the difference with this game is that there is a lower time limit to guess the word and also lines that illustrate how many letters the word/words contain e.g _ _ _ _ _. When the game session ends all the players gets reseted and a new game starts with a new randomized drawer. It felt very natural and was very fun to play.
 
 #### Drawing Trivia
 
 [![](http://i.imgur.com/hHaVOUX.jpg)](http://i.imgur.com/hHaVOUX.jpg)
 
-The starter screen in this application is simple, you have two different choices either you can push play or settings. If you chose to play you're going to be sent to the guessing page where it will appear different pictures and you can start guessing. When you guesses right there will be an overlay screen to indicate that you were right and you there is only one button (continue) where you have to push to get to the next guessing screen.
+The starter screen in this application is simple, you have two different choices; either you can play or change settings. If you chose to play, you're going to be sent to the guessing page where there will appear different pictures and you can start guessing. When you guesses right there will be an overlay screen to indicate that you were right and then there is only one button (continue) where you have to push that to get to the next guessing screen.
 
 #### Wow Animal Guess
 
 [![](http://i.imgur.com/DrOGbxz.jpg)](http://i.imgur.com/DrOGbxz.jpg)
 
-In this game the first screen only gives you one option, which is to play. You can of course chose settings but the main focus is on the play button. When you pushed the play button you are getting send to the guesser screen. In this game you get a overlayout when the correct word is written and this screen will tell you that you were right and also give you option to share on different social media. There is also a button to continue and when you pushed that one you will be send to next guesser screen.
+In this game the first screen only gives you one option, which is to play. You can of course chose settings but the main focus is on the play button. When you push the play button you are getting sent to the guessing screen. In this game you get an overlay when the correct word is written and this screen will tell you that you were right and also give you the option to share your result on different social media like Facebook. There is also a button to continue and when you pushed that,you will be sent to the next guessing screen.
 
 
 ### Result and Conclusion
