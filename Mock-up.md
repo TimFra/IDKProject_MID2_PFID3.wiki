@@ -6,7 +6,7 @@
 
 [![](http://i.imgur.com/GvlJICS.png)](http://i.imgur.com/GvlJICS.png)
 
-* _**Click on the image to see full size.**_
+_**Click on the image to see full size.**_
 
 
 ###Public Screen
