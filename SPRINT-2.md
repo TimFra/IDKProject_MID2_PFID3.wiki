@@ -3,7 +3,7 @@
 #Sprint 2 (18 may 2015-22 may 2015)
 
 ###Introduction 
-When discussing our game logic we decided to do some more benchmarking. We looked up other drawing games and researched how they move their players along in the game. Below you can take part of which games we looked at and what our conclusion was.
+When discussing our game logic we decided to do some more benchmarking. We looked up other drawing games and researched how they move their players through the game. Below you can take part of which games we looked at and what our conclusion was. You can aslo look at the task flow of our game and see what we did during our second sprint.
 
 ### Task Flow
 
