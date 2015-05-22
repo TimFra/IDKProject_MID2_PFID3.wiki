@@ -17,6 +17,11 @@ _**Click on the image to see full size**_
 
 This is how our application looks after the second sprint (a weeks work). It follows our graphical profile and we have tried to implement more of the orange colors from the logo. We have given the buttons styles to make the application look more polished. We still have some work to do and some fragments to implement to make the game more like other drawing games. In Sprint 3 we will try to implement a color and tool picker view as well as a word category view. For now we have a fully functioning game that needs some more styling.
 
+###Draw Stuff: The look of our public screen after Sprint 2
+![](http://i.imgur.com/0aEc5av.png)
+
+This is the look of our winner screen on our public screen. After Sprint 2 the public screen presents the players with the drawn picture as well as the chat (which they can also see in their phones). When someone wins the game presents the winner. The game aslo tells the players when someone is drawing or if the drawer has quit (so that someone else can chose to draw). During Sprint 3 we will try to implement the colors to the public screen chat as well so that it looks more like the smartphone version. That will make it more readable. We will also try to implement the colors for drawing.
+
 ### Benchmarking: Updated UX and UI research
 
 #### RitaGissa
