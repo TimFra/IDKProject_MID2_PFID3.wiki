@@ -26,7 +26,7 @@ The first screen is simple and contains different options for either starting a 
 
 #### GASLite (Multiplayer)
 
-[![] (http://i.imgur.com/P3tV2oe.jpg)](http://i.imgur.com/P3tV2oe.jpg)
+[![] (http://i.imgur.com/P3tV2oe.jpg)] [![] (http://i.imgur.com/P3tV2oe.jpg)
 
 The first screen on this app is a login screen where you choose your username and your avatar. When you have chosen these, you get re-directed to a server screen where you connect to one of the servers that are available. Once you have picked one, your game starts and you get the option wether you want to draw or just guess. If you want to draw you get a place in the draw que. The player which is first in line then starts drawing and the other participants guesses in a chat function. If someone guesses the correct answer they get points, as well as the one drawing. When it's your turn to draw you get a word which you are to start drawing.
 
