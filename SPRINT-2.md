@@ -12,6 +12,11 @@ This task flow shows how the game logic is set and how every decision correspond
 [[![](http://i.imgur.com/CzxiZvJ.png)](http://i.imgur.com/CzxiZvJ.png)](http://i.imgur.com/CzxiZvJ.png)
 _**Click on the image to see full size**_
 
+###The current look of our application "Draw Stuff"
+![](http://i.imgur.com/3z0SLNr.png) ![](http://imgur.com/3z0SLNr,Qkd1uBz#1)
+
+This is how our application looks after the second sprint (a weeks work). It follows our graphical profile and we have tried to implement more of the orange colors from the logo. We have given the buttons styles to make the application look more polished. We still have some work to do and some fragments to implement to make the game more like other drawing games. In Sprint 3 we will try to implement a color and tool picker view as well as a word category view. For now we have a fully functioning game that needs some more styling.
+
 ### Benchmarking: Updated UX and UI research
 
 #### RitaGissa
