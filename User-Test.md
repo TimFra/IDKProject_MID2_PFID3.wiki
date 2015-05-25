@@ -41,5 +41,5 @@ We were very pleased to see that even the users without smartphones got so excit
 **Guessers in progress**
 
 
-[![](http://i.imgur.com/sWrTvpN.png)](https://www.youtube.com/watch?v=MtOl_hppxmo)
+[![](http://i.imgur.com/78Z8jdO.png)](https://www.youtube.com/watch?v=MtOl_hppxmo)
 **Winner screen**
