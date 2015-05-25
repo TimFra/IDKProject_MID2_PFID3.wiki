@@ -20,7 +20,10 @@ One difference we saw between the guessers and the painter were that the guesser
 ![](http://i.imgur.com/s5VdMVj.jpg)
 _The user test participants having fun playing DrawStuff!_
 
-The ones who didn't have a phone almost seems more enthusiastic than the ones who did. The result of they not having a phone were that they could have a overview of the public screen all the time. They were mot outspoken and engaged more with the others because they wanted to help out guessing so in it's turn they guesses and discussed out loud. We also noticed that one of the participants began to help the drawer and they made the painting together. 
+The ones who didn't have a smartphone almost seemed more enthusiastic than the ones who did. The result of them not having a smartphone were that they could have an overview of the public screen all the time. They were more outspoken and engaged more with the others because they wanted to help out with the guessing part, so because of that, they guessed and discussed the game out loud. We also noticed that one of the participants began to help the painter and they made the painting together. 
+
+![](http://i.imgur.com/vmvVphp.jpg)
+_Some of the guessers working together to win the game._
 
 The testers mentioned some function they would have prefered in the game and one of them were a erase function to be able to go back or start all over when getting a word. They also wanted different color to be able to make the painting better and the game more fun. To indicate when the game is over they also wanted a time intervall of approximately 60 seconds. There were also suggestions of music and a point system to make it more competitive. 
 
