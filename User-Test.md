@@ -27,11 +27,10 @@ _Some of the guessers working together to win the game._
 
 The testers mentioned some functions that they would want to add in the game. One of them was an eraser, the ability to go back (step backwards in the drawing) or to start all over (throw the painting in the trash). They also wanted to be able to pick different colors to make the painting better and the game more fun. To indicate when the game is over, they also wanted a time intervall of approximately 60 seconds. There were also suggestions like adding music and a point system to make it more competitive. 
 
-###  Conclusion
-Even though the drawer had their most focus on the mobile screen we don't feel that that's a problem for our game. We understand that it's easier to paint and look at were you painting. The public screen will be more used by the guesser as well as people passing by. Functionalities such as being able to erase and use different colors is something we want to implement. We are thinking of a function to be able to delete everything at once to get a new blank sheet. We want to do it in one instead of being able to just back because of the shot amount of time.
+###Conclusion
+Even though the painter was most focused on the mobile screen we don't feel that that's a problem for our game. We understand that it's easier to paint and look at were you painting. The public screen will be used more by the guesser as well as people passing by. Functionalities such as being able to erase and use different colors is something we want to implement. We are thinking of a function to be able to delete everything at once to get a new blank sheet. The step backwards is something that we are going to evaluate.
 
- This also bring us to the time issue, as they said it's good to know how much time you as a drawer has and the same is for the guessers. It makes it more like a comeptition so to indicate a timer on 60 seconds is something we defiantly want to do. As one of the user said it would make it more fun and more of a competition if there were some kind of highscore or point system to make it feel more like a game.   
+They also said it's good to know how much time you, as a painter, have and the same goes for the guessers. It makes it more like a competition. To indicate a timer of 60 seconds is something we defiantly want to do. As one of the user said, it would make it more fun and more of a competition if there were some kind of highscore or point system, to make it feel more like a game.   
 
-
-We were very pleased to see that user without phone got so engage and also to see that they interact with each other. This was a good confirmation for us because one of the main goal with our concept were to get student to interact with each other.
+We were very pleased to see that even the users without smartphones got so excited about the game and it was also fun to see that the users interacted with each other. This was a good confirmation for us because one of the main goals with our concept was to get students to interact with each other.
 
