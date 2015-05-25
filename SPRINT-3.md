@@ -9,6 +9,6 @@ For Sprint 3 we are focusing on fixing a few bugs as well as polishing the appli
 This is a picture from our user test. Read more about the test and our conclusions under "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test)".
 
 ###Updated application UI design
-![] (http://i.imgur.com/xRbfSUJ.png) ![](http://i.imgur.com/tqruanT.png)
+![] (http://i.imgur.com/lJizfwH.png) ![](http://i.imgur.com/rstlw0V.png)
 
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
