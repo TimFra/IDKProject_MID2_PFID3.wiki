@@ -17,6 +17,3 @@ This is a picture from our user test. Read more about the test and our conclusio
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
 
 
-
-<div class="amara-embed" data-height="480px" data-width="854px" data-url="https://www.youtube.com/watch?v=r_T1MUvo9Ew">
-</div>
