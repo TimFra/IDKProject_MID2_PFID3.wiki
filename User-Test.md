@@ -8,14 +8,17 @@ _Some of the people playing DrawStuff, both visitors from Mexico and some of our
 When starting the test the participants easily understood the meaning of the game and also how to use it. One thing we noticed was that one of the testers didn't know what to do when she finished drawing. She asked about something that could indicate that she was done. We also noticed that the painter looked at their mobile most of the time and was very focused on the smartphone until she was done and then she looked up and waited on people to guess what it was. The painter metioned that she wanted a function for being able to switch words when it was something she wasn't able to draw.
 
 ![](http://i.imgur.com/Dn7hwgh.jpg)
+_The first painter got to draw a frog._
 
 The guesser on the other hand was very quick to understand what their tasks were and how to make guesses and chat with each other. One problem we noticed was that some of the words were too complicated. We had a double word with a hyphen and we saw that even if the testers wrote the right word they didn't get the right answer because they were writing it wrong. 
 
 ![](http://i.imgur.com/TlXF6AQ.jpg)
+_The word "hot-air balloon" was where we understood that the game might be too hard._
 
 One difference we saw between the guessers and the painter were that the guesser looked more at the public display then the person painting did. They were more interested in what others were guessing and what they could write themselves. 
 
 ![](http://i.imgur.com/s5VdMVj.jpg)
+_The user test participants having fun playing DrawStuff!_
 
 The ones who didn't have a phone almost seems more enthusiastic than the ones who did. The result of they not having a phone were that they could have a overview of the public screen all the time. They were mot outspoken and engaged more with the others because they wanted to help out guessing so in it's turn they guesses and discussed out loud. We also noticed that one of the participants began to help the drawer and they made the painting together. 
 
