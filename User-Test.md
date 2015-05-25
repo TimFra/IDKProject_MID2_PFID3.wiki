@@ -34,10 +34,10 @@ They also said it's good to know how much time you, as a painter, have and the s
 
 We were very pleased to see that even the users without smartphones got so excited about the game and it was also fun to see that the users interacted with each other. This was a good confirmation for us because one of the main goals with our concept was to get students to interact with each other.
 
-**Guessers in progress**
+
 [![](http://i.imgur.com/Tzcz2eI.png)](https://www.youtube.com/watch?v=Bka-5tTbFJo)
+**Guessers in progress**
 
 
-**Winner screen**
 [![](http://i.imgur.com/sWrTvpN.png)](https://www.youtube.com/watch?v=MtOl_hppxmo)
-
+**Winner screen**
