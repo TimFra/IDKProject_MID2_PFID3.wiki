@@ -1,6 +1,3 @@
-# User Test
-
-
 
 We held a user test with a group of seven persons. Our idea were to not explain to much about the concept because we wanted to try the testers understanding for the game and see if they understood how they were going to use it. We gave four of the testers a phone and even though three of them didn't have a phone we could use them as participants as well because when playing our game on a public display we want people to be engaged even if they don't interact with the screen. One of our goals are to entertain the students and get them to interact with each others.
 
