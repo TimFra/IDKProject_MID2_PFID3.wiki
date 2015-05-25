@@ -10,7 +10,7 @@
 * [[Logo & Banner]]
 * [[Design Principles]]
 
-**Research Reports**
+**Research Report**
 
 * [[Introduction]]
 * [[Concept Description]]
