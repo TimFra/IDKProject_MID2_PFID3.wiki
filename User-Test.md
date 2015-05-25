@@ -37,7 +37,7 @@ They also said it's good to know how much time you, as a painter, have and the s
 We were very pleased to see that even the users without smartphones got so excited about the game and it was also fun to see that the users interacted with each other. This was a good confirmation for us because one of the main goals with our concept was to get students to interact with each other.
 
 
-![](http://i.imgur.com/1oHI9io.gifv)
+![](http://imgur.com/1oHI9io)
 **Guessers in progress**
 
 
