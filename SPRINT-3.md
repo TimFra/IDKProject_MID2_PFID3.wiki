@@ -15,3 +15,13 @@ This is a picture from our user test. Read more about the test and our conclusio
 ![] (http://i.imgur.com/901KNnW.png) ![](http://i.imgur.com/NkzybV7.png)
 
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
+
+
+
+<object width="425" height="350">
+  <param name="movie" value="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg" />
+  <param name="wmode" value="transparent" />
+  <embed src="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg"
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
