@@ -20,5 +20,4 @@ Even though the drawer had their most focus on the mobile screen we don't feel t
 We were very pleased to see that user without phone got so engage and also to see that they interact with each other. This was a good confirmation for us because one of the main goal with our concept were to get student to interact with each other.
 
 
-<a href="https://www.youtube.com/watch?v=r_T1MUvo9Ew
-" target="_blank">
+<a href="https://youtu.be/r_T1MUvo9Ew">
