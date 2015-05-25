@@ -15,3 +15,7 @@ This is a picture from our user test. Read more about the test and our conclusio
 ![] (http://i.imgur.com/901KNnW.png) ![](http://i.imgur.com/NkzybV7.png)
 
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
+
+###Bug fixes
+![](http://i.imgur.com/NI8GkhT.jpg)
+* We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
