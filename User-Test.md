@@ -2,6 +2,7 @@
 We held a user test with a group of seven people from a university in Mexico (who were visiting Malmö University). Our idea was to not explain too much about the concept because we wanted to try and see if the testers understood the game and if they understood how they were going to play. We gave four of the testers a smartphone and even though three of them didn't have one, we could consider them participants anyway, as they participated. This showed us that, even if just some people are playing our game on the public display, others want to engage even if they don't interact with the screen themselves. One of our goals are to entertain the students and get them to interact with each other, so it was fun to see that this actually was the case.
 
 ![](http://i.imgur.com/P5WY6RP.jpg)
+_Some of the people playing DrawStuff, both visitors from Mexico and some of our lectors at Malmo University._
 
 ###  Result
 When starting the test the participants easily understood the meaning of the game and also how to use it. One thing we noticed was that one of the testers didn't know what to do when she finished drawing. She asked about something that could indicate that she was done. We also noticed that the painter looked at their mobile most of the time and was very focused on the smartphone until she was done and then she looked up and waited on people to guess what it was. The painter metioned that she wanted a function for being able to switch words when it was something she wasn't able to draw.
