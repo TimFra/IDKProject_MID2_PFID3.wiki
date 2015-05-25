@@ -3,6 +3,7 @@
 * [[Concept Description]]
 * [[Group members & group contract]]
 * [[Game Logic]]
+* [[User Test]]
 
 **Graphical Profile**
 
