@@ -1,3 +1,5 @@
+![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
+
 ###Introduction
 We held a user test with a group of seven people from a university in Mexico (who were visiting Malmö University). Our idea was to not explain too much about the concept because we wanted to try and see if the testers understood the game and if they understood how they were going to play. We gave four of the testers a smartphone and even though three of them didn't have one, we could consider them participants anyway, as they participated. This showed us that, even if just some people are playing our game on the public display, others want to engage even if they don't interact with the screen themselves. One of our goals are to entertain the students and get them to interact with each other, so it was fun to see that this actually was the case.
 
