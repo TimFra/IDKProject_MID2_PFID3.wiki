@@ -4,6 +4,9 @@
 ###Intoduction
 For Sprint 3 we are focusing on fixing a few bugs as well as polishing the application so that we get in a few of our wish list functions and visuals as well. Furthermore we are conducting user tests during this Sprint. Read more about them under "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test)".
 
+![](http://i.imgur.com/frAU99I.jpg)
+This is a picture of our updated TO DO-lists for Java and Android as well as our updated wishlist.
+
 ###User test
 ![](http://i.imgur.com/BJbcqaB.jpg)
 This is a picture from our user test. Read more about the test and our conclusions under "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test)".
