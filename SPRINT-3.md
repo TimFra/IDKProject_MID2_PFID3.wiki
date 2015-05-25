@@ -6,4 +6,4 @@ For Sprint 3 we are focusing on fixing a few bugs as well as polishing the appli
 
 ###User test
 ![](http://i.imgur.com/BJbcqaB.jpg)
-This is a picture from our user test. Read more about the test under "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test)".
+This is a picture from our user test. Read more about the test and our conclusions under "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test)".
