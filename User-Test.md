@@ -25,7 +25,7 @@ The ones who didn't have a smartphone almost seemed more enthusiastic than the o
 ![](http://i.imgur.com/vmvVphp.jpg)
 _Some of the guessers working together to win the game._
 
-The testers mentioned some function they would have prefered in the game and one of them were a erase function to be able to go back or start all over when getting a word. They also wanted different color to be able to make the painting better and the game more fun. To indicate when the game is over they also wanted a time intervall of approximately 60 seconds. There were also suggestions of music and a point system to make it more competitive. 
+The testers mentioned some functions that they would want to add in the game. One of them was an eraser, the ability to go back (step backwards in the drawing) or to start all over (throw the painting in the trash). They also wanted to be able to pick different colors to make the painting better and the game more fun. To indicate when the game is over, they also wanted a time intervall of approximately 60 seconds. There were also suggestions like adding music and a point system to make it more competitive. 
 
 ###  Conclusion
 Even though the drawer had their most focus on the mobile screen we don't feel that that's a problem for our game. We understand that it's easier to paint and look at were you painting. The public screen will be more used by the guesser as well as people passing by. Functionalities such as being able to erase and use different colors is something we want to implement. We are thinking of a function to be able to delete everything at once to get a new blank sheet. We want to do it in one instead of being able to just back because of the shot amount of time.
