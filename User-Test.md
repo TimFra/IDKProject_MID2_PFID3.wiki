@@ -8,8 +8,13 @@ When starting the test the participants easily understood the meaning of the gam
 
 ![](http://i.imgur.com/Dn7hwgh.jpg)
 
-The guesser on the other hand was very quick to understand what their task were and how to answer and chat. One problem we noticed were that some of the words were to complicated. We had double word with a hyphen and we saw that even if the testers wrote the right word they didn't get the right answer because they were writing it wrong. 
-One difference we saw between the guesser and drawer were that the guesser looked more at the public display then the drawer. They were more interested in what other guessed and what they could write themselves. 
+The guesser on the other hand was very quick to understand what their tasks were and how to make guesses and chat with each other. One problem we noticed was that some of the words were too complicated. We had a double word with a hyphen and we saw that even if the testers wrote the right word they didn't get the right answer because they were writing it wrong. 
+
+![](http://i.imgur.com/TlXF6AQ.jpg)
+
+One difference we saw between the guessers and the painter were that the guesser looked more at the public display then the person painting did. They were more interested in what others were guessing and what they could write themselves. 
+
+![](http://i.imgur.com/s5VdMVj.jpg)
 
 The ones who didn't have a phone almost seems more enthusiastic than the ones who did. The result of they not having a phone were that they could have a overview of the public screen all the time. They were mot outspoken and engaged more with the others because they wanted to help out guessing so in it's turn they guesses and discussed out loud. We also noticed that one of the participants began to help the drawer and they made the painting together. 
 
