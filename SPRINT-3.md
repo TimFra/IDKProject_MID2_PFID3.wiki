@@ -18,10 +18,5 @@ We have worked some more on the UI design as we got some valuable feedback from 
 
 
 
-<object width="425" height="350">
-  <param name="movie" value="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg" />
-  <param name="wmode" value="transparent" />
-  <embed src="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
+<div class="amara-embed" data-height="480px" data-width="854px" data-url="https://www.youtube.com/watch?v=r_T1MUvo9Ew">
+</div>
