@@ -48,6 +48,8 @@ His specialties includes:
  
 As a Executive Technical Leader he is responsible for a technical team across Europe who evangelize, develop, deploy and deliver solutions that are highly valued by clients and partners. Their solutions enable organizations to extend the impact of their existing IT systems by augmenting with capabilities to improve their consumption.
 
+Brandon is currently responsible for the successful adoption of IBM Cloud platforms across Europe. Prior to helping clients optimize their enterprise IT outcomes he worked in development at Telelogic building tools to improve organizations ability to deliver software. He’s worked on everything from deeply embedded real-time systems and protocols that run our basic communication services to high-scale enterprise banking, retail and defense systems across the globe. There isn’t anything he enjoys more than seeing teams come together to pull off amazing advances in the usage of software to solve today’s challenges.  
+
 ###Watson
 
 The Watson Health Cloud platform will create “new health­based offerings that leverage information collected from personal health, medical and fitness devices” providing “better insights, real­time feedback and recommendations to improve everything from personal health and wellness to acute and chronic care. 
