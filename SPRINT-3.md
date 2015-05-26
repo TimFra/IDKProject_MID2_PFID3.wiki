@@ -19,3 +19,28 @@ We have worked some more on the UI design as we got some valuable feedback from 
 ###Bug fixes
 ![](http://i.imgur.com/NI8GkhT.jpg)
 * We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
+
+
+## Reviewer Research
+
+### Brandon Jones
+
+Brandon Jones has been the Executive Technical Leader, WebSphere of Europe (IBM) since June 2013 where he works with organizations daily to analyse transformational needs and deliver  
+successful business outcomes.  
+His specialties includes: 
+
+* Business Transformation 
+* Business Intelligence 
+* Process Improvement 
+* Mobility 
+* IT Strategy 
+* IT & SW Delivery 
+* Portfolio Management 
+* BPM (Business Process Management) 
+* ALM (Application Lifecycle Management) 
+* PLM (Product Lifecycle Management) 
+* Architecture Management (Enterprise, Systems, Software) 
+* Application Platforms (on Cloud, Mainframe, Distributed) 
+* Public Speaker 
+ 
+As a Executive Technical Leader he is responsible for a technical team across Europe who evangelize, develop, deploy and deliver solutions that are highly valued by clients and partners. Their solutions enable organizations to extend the impact of their existing IT systems by augmenting with capabilities to improve their consumption.
