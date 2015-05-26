@@ -27,6 +27,7 @@ We have worked some more on the UI design as we got some valuable feedback from 
 
 ![](https://media.licdn.com/media/p/7/000/232/2d3/1649adf.jpg)
 
+
 Brandon Jones has been the **Cloud and Mobile Platforms Technical Executive, Europe at IBM** since June 2013 where he works with organizations daily to analyse transformational needs and deliver  
 successful business outcomes.  
 His specialties includes: 
