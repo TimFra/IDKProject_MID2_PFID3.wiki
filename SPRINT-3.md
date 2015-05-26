@@ -21,12 +21,11 @@ We have worked some more on the UI design as we got some valuable feedback from 
 * We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
 
 
-## Reviewer Research
+### Reviewer Research
 
 ### Brandon Jones
 
 ![](https://media.licdn.com/media/p/7/000/232/2d3/1649adf.jpg)
-
 
 Brandon Jones has been the **Cloud and Mobile Platforms Technical Executive, Europe at IBM** since June 2013 where he works with organizations daily to analyse transformational needs and deliver  
 successful business outcomes.  
