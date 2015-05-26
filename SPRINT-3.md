@@ -50,6 +50,15 @@ As a Executive Technical Leader he is responsible for a technical team across Eu
 
 Brandon is currently responsible for the successful adoption of IBM Cloud platforms across Europe. Prior to helping clients optimize their enterprise IT outcomes he worked in development at Telelogic building tools to improve organizations ability to deliver software. He’s worked on everything from deeply embedded real-time systems and protocols that run our basic communication services to high-scale enterprise banking, retail and defense systems across the globe. There isn’t anything he enjoys more than seeing teams come together to pull off amazing advances in the usage of software to solve today’s challenges.  
 
-###Watson
+### IBM Sweden AB 
+IBM is a world leading company  in information processing . With more than 400 000 employees and thousands of technology and business partners worldwide , they  are a globally integrated company working across borders to provide the customers access to the combined expertise of their worldwide organization . They offer IT systems , software and services that help their customers to free up capacity for innovation . For them , innovation is not just something that affects products and services , but something that permeates the entire company , its business processes , management systems and corporate culture.  They're customers innovative solutions gives them a competitive advantage in the increasingly globalized economy. 
+ 
+IBM has always focused on innovation, perhaps more than any other IT company . During more than 60 years , IBM has been the tone rewarding in running computer development forward and invests every year 5-6 billion dollars on research and development. 
+Examples of breakthrough innovations from IBM 's disk drives, programming languages , relational, DRAM memories, RISC processors and semiconductors with copper instead of aluminum. Four IBM researchers have received the Nobel Prize , the scanning tunneling microscope and research on superconductivity. 
+IBM has there Swedish main offices located at Kista in Stockholm, where most employees have their base .They also have regional offices in Malmö, Gothenburg and Sundsvall. In addition, there is service and service offices across the country. 
+   
+
+
+### Watson
 
 The Watson Health Cloud platform will create “new health­based offerings that leverage information collected from personal health, medical and fitness devices” providing “better insights, real­time feedback and recommendations to improve everything from personal health and wellness to acute and chronic care. 
