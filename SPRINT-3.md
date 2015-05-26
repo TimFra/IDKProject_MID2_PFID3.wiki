@@ -73,3 +73,4 @@ The Watson Health Cloud platform will create “new health­based offerings that
 4. What makes the Watson system special to work with? 
 5. Are you often work in teams? And if so, how many people are included?
 6. What kind of pros and cons is there in working in such a big company?
+7. As an Executive Technical Leader, what kind of decisions would you consider hard to make?
