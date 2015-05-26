@@ -46,3 +46,7 @@ His specialties includes:
 * Public Speaker 
  
 As a Executive Technical Leader he is responsible for a technical team across Europe who evangelize, develop, deploy and deliver solutions that are highly valued by clients and partners. Their solutions enable organizations to extend the impact of their existing IT systems by augmenting with capabilities to improve their consumption.
+
+###Watson
+
+The Watson Health Cloud platform will create “new health­based offerings that leverage information collected from personal health, medical and fitness devices” providing “better insights, real­time feedback and recommendations to improve everything from personal health and wellness to acute and chronic care. 
