@@ -20,6 +20,10 @@ We have worked some more on the UI design as we got some valuable feedback from 
 
 We have made it possible for the painter to pick colors and to use the eraser. This also translates to the public screen. It's not the exakt same colors at the moment as Eclipse uses pre-decided colors and the app can have nicer looking ones. We haven't decided if this is something that bothers us yet.
 
+![](http://i.imgur.com/xmVGY8D.png)
+
+This is how the public screen translates the colors via Firebase at the moment.
+
 ###Bug fixes
 ![](http://i.imgur.com/NI8GkhT.jpg)
 * We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
