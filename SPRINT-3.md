@@ -16,7 +16,7 @@ This is a picture from our user test. Read more about the test and our conclusio
 
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
 
-![](http://i.imgur.com/0V1QPtJ.png) ![](http://i.imgur.com/sKEGmEF.png)
+![](http://i.imgur.com/XjAMVYs.png) ![](http://i.imgur.com/r6iFkgC.png)
 
 ###Bug fixes
 ![](http://i.imgur.com/NI8GkhT.jpg)
