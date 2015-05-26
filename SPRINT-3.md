@@ -55,7 +55,7 @@ IBM is a world leading company  in information processing . With more than 400 0
  
 IBM has always focused on innovation, perhaps more than any other IT company . During more than 60 years , IBM has been the tone rewarding in running computer development forward and invests every year 5-6 billion dollars on research and development. 
 Examples of breakthrough innovations from IBM 's disk drives, programming languages , relational, DRAM memories, RISC processors and semiconductors with copper instead of aluminum. Four IBM researchers have received the Nobel Prize , the scanning tunneling microscope and research on superconductivity. 
-IBM has there Swedish main offices located at Kista in Stockholm, where most employees have their base .They also have regional offices in Malmö, Gothenburg and Sundsvall. In addition, there is service and service offices across the country. 
+IBM has their Swedish main offices located at Kista in Stockholm, where most employees have their base .They also have regional offices in Malmö, Gothenburg and Sundsvall. In addition, there is service and service offices across the country. 
    
 
 
