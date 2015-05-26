@@ -65,3 +65,11 @@ Watson is a cognitive system that enables a new partnership between people and c
 The system is built to mirror the same learning process that we have – through the power of cognition. What drives this process is a common cognitive framework that humans use to inform their decisions: Observe, Interpret, Evaluate, and Decide.
 
 The Watson Health Cloud platform will create “new health­based offerings that leverage information collected from personal health, medical and fitness devices” providing “better insights, real­time feedback and recommendations to improve everything from personal health and wellness to acute and chronic care. 
+
+### Questions 
+
+1. Can you describe your daily work routine?
+2. What's your main responsibility?
+3. What kind of attributes is requried to work at IBM?
+4. What makes the Watson system special? 
+5. 
