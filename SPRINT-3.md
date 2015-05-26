@@ -38,9 +38,9 @@ His specialties includes:
 * IT Strategy 
 * IT & SW Delivery 
 * Portfolio Management 
-* BPM (Business Process Management) 
-* ALM (Application Lifecycle Management) 
-* PLM (Product Lifecycle Management) 
+* BPM [(Business Process Management)](http://en.wikipedia.org/wiki/Business_process_management)
+* ALM [(Application Lifecycle Management)](http://en.wikipedia.org/wiki/Application_lifecycle_management) 
+* PLM [(Product Lifecycle Management) ](http://sv.wikipedia.org/wiki/Product_Lifecycle_Management)
 * Architecture Management (Enterprise, Systems, Software) 
 * Application Platforms (on Cloud, Mainframe, Distributed) 
 * Public Speaker 
