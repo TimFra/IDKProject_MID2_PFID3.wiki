@@ -70,5 +70,5 @@ The Watson Health Cloud platform will create “new health­based offerings that
 1. Can you describe your daily work routine?
 2. What's your main responsibility?
 3. What kind of attributes is requried to work at IBM?
-4. What makes the Watson system special? 
+4. What makes the Watson system special to work with? 
 5. 
