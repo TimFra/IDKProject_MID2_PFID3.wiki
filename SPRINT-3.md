@@ -61,4 +61,6 @@ IBM has there Swedish main offices located at Kista in Stockholm, where most emp
 
 ### Watson
 
+Watson is built to mirror the same learning process that we have – through the power of cognition. What drives this process is a common cognitive framework that humans use to inform their decisions: Observe, Interpret, Evaluate, and Decide.
+
 The Watson Health Cloud platform will create “new health­based offerings that leverage information collected from personal health, medical and fitness devices” providing “better insights, real­time feedback and recommendations to improve everything from personal health and wellness to acute and chronic care. 
