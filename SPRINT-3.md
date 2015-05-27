@@ -16,7 +16,7 @@ This is a picture from our user test. Read more about the test and our conclusio
 
 We have worked some more on the UI design as we got some valuable feedback from our product owner during Sprint 2. The feedback we got was that the colors in the chat was too bright. He also wanted us to work some more on the buttons.
 
-![](http://i.imgur.com/XjAMVYs.png)  ![](http://i.imgur.com/r6iFkgC.png)
+![](http://i.imgur.com/2WnOhwq.png)  ![](http://i.imgur.com/UShIF2j.png)
 
 We have made it possible for the painter to pick colors and to use the eraser. This also translates to the public screen. It's not the exakt same colors at the moment as Eclipse uses pre-decided colors and the app can have nicer looking ones. We haven't decided if this is something that bothers us yet.
 
