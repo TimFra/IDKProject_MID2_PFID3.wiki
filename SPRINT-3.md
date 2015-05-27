@@ -24,6 +24,10 @@ We have made it possible for the painter to pick colors and to use the eraser. T
 
 This is how the public screen translates the colors via Firebase at the moment.
 
+![](http://i.imgur.com/NIuPcPl.png) ![](http://imgur.com/NIuPcPl,xkbIKcM#1)
+
+We have made it possible for the user to pick a username that will appear in the chat. We have also made it possible for the painter to erase something that he or she has painted. Lastly, we have made it possible to scrap a painting by selecting the trashcan. Then the player can start over. We decided to remove the pen button as the colors works as a pen. We also decided to remove the "Done" button, as it is a game with a time limit. The painter gets kicked out when the session is over.
+
 ###Bug fixes
 ![](http://i.imgur.com/NI8GkhT.jpg)
 * We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
