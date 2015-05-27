@@ -36,6 +36,11 @@ We decided to re-style the public display AGAIN. Now it looks like this to bette
 
 We fixed a "Game Over"-screen for when no one in the cat guessed the right word and the time is up. Then the game waits for someone new to draw.
 
+![](http://i.imgur.com/4jelLKx.png)
+![](http://i.imgur.com/2tivmUd.png)
+
+We created some new designs for the public display as it was easier to use images than to create lables for all the text.
+
 ###Bug fixes
 ![](http://i.imgur.com/NI8GkhT.jpg)
 * We fixed a bug that kicked out the current painter, which lead to Firebase problems as the game thought that someone was still drawing. No one would be able to draw again if that happend, so it was a very important fix. 
