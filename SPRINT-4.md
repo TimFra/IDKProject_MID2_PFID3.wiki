@@ -18,6 +18,14 @@ _This is an overview of all the steps in the mobile application._
 * The guessers can also communicate with each other in the chat during the game.
 
 ###Public screen flow
+![](http://i.imgur.com/m0h1nqr.png)
+_Waiting screen._
+
+![](http://i.imgur.com/qaGFHug.png)
+_Winner screen._
+
+![](http://i.imgur.com/mr5Wese.png)
+_Game Over screen._
 
 ###Concept movie
 
