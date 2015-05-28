@@ -33,3 +33,5 @@ This is the different steps and results that the players can see on the public s
 
 ###The Team
 ![](http://i.imgur.com/qbFZWSX.jpg)
+From the left: Christian, Anton, Oliver, Tim, Nellie & Victoria.
+Photo: Amanda
