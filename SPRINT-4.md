@@ -33,6 +33,6 @@ This is the different steps and results that the players can see on the public s
 
 ###The Team
 ![](http://i.imgur.com/qbFZWSX.jpg)
-From the left: Christian, Anton, Oliver, Tim, Nellie & Victoria.
+_From the left: Christian, Anton, Oliver, Tim, Nellie & Victoria._
 ![](http://i.imgur.com/JAAoouW.jpg)
-And here they are again with their crazy scrum master..
+_And here they are again with their crazy scrum master Amanda.._
