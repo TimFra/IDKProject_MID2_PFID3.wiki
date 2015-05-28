@@ -102,4 +102,4 @@ The Watson Health Cloud platform will create “new health­based offerings that
 ### Summary 
 Sprint 3 has been a very adventures week with a lot of bug fixes, wish-list implementations and even a successful User test. This week started out with a lot of things to fix and tweak to make a successful presentation on Friday (29th may),  so as usual we began with our sprint planning and got a good kick start into finishing the project.
 
- The User test was very successful where in short notice we got offered to test seven persons that was visiting from Mexico, see more on  the "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test) page.
+ The User test was very successful where in short notice we got offered to test seven persons that was visiting from Mexico, see more on  the "[User Test](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/User-Test) page. The feedback we got was extremely good and in some aspects validated our own thoughts of the project. 
