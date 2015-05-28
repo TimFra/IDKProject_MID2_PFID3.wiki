@@ -31,3 +31,5 @@ This is the different steps and results that the players can see on the public s
 
 ###Concept movie
 
+###The Team
+![](http://i.imgur.com/lvKgQ4G.jpg)
