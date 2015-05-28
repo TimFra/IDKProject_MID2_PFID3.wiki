@@ -2,6 +2,7 @@
 
 #Sprint 4 (1 june 2015-4 june 2015)
 
+###Game Introduction
 The game is place specific to Malmö Universitys building "Niagara". The concept includes the use of second screens, where the game is displayed on a public screen while the players play the game on their smartphones.
 
 ###Mobile application flow
@@ -16,4 +17,6 @@ _This is an overview of all the steps in the mobile application._
 * The guessers can also communicate with each other in the chat during the game.
 
 ###Public screen flow
+
+###Concept movie
 
