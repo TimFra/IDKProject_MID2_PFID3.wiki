@@ -27,5 +27,7 @@ _Winner screen._
 ![](http://i.imgur.com/mr5Wese.png)
 _Game Over screen._
 
+This is the different steps and results that the players can see on the public screen. They can chat with each other and guess what the painter is drawing. They can see when the game wants someone new to draw and when someone wins. The game also shows a game over screen when none of the guessers has guessed the correct word in time. 
+
 ###Concept movie
 
