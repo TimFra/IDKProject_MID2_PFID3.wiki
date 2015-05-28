@@ -11,7 +11,7 @@ The game is place specific to Malmö Universitys building "Niagara". The concept
 _This is an overview of all the steps in the mobile application._ 
 
 ###How to play
-* Each game will last for 60 seconds.
+* Each game will last for 70 seconds.
 * The player can either choose to be a painter or a guesser.
 * As a painter, the player will get a word to draw.
 * As soon as the painter has begun drawing, the guessers can start guessing.
