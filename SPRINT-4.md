@@ -2,8 +2,18 @@
 
 #Sprint 4 (1 june 2015-4 june 2015)
 
+The game is place specific to Malmö Universitys building "Niagara". The concept includes the use of second screens, where the game is displayed on a public screen while the players play the game on their smartphones.
+
 ###Mobile application flow
 ![](http://i.imgur.com/qo4UZoT.png)
+
+_This is an overview of all the steps in the mobile application._ 
+
+* Each game will last for 60 seconds.
+* The player can either choose to be a painter or a guesser.\n \n
+* As a painter, the player will get a word to draw.\n \n
+* As soon as the painter has begun drawing, the guessers can start guessing.\n \n
+* The guessers can also communicate with each other in the chat during the game.
 
 ###Public screen flow
 
