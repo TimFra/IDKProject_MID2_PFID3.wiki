@@ -106,4 +106,5 @@ Sprint 3 has been a very adventures week with a lot of bug fixes, wish-list impl
 
 Within the UI there has been a few tweaks, changes and impalements. One of the biggest changes game-wise was the implementation of colors in the application and also the changes to java so it corresponds with this color change. We also added a functional fragment where the player can pick there own personalized user name and category selection when you attempt to enter Draw.
 
+Thurdermore, we changed added a Game Over display on the public screen when the time limit (70 seconds) has run out without the word successfully guessed and also changed the style of the "Waiting for new player" display.
 
