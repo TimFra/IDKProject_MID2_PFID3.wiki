@@ -2,6 +2,8 @@
 
 #Sprint 4 (1 june 2015-4 june 2015)
 
-###Application flow
+###Mobile application flow
 ![](http://i.imgur.com/qo4UZoT.png)
+
+###Public screen flow
 
