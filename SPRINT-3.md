@@ -99,5 +99,5 @@ The Watson Health Cloud platform will create “new health­based offerings that
 6. What kind of pros and cons is there in working in such a big company?
 7. As an Executive Technical Leader, what are the hardest decisions you have to make?
 
-## Summary 
-Sprint 3 has been a very adventures week with a lot of bug fixes, wish-list implementations and even a successful User test.
+### Summary 
+Sprint 3 has been a very adventures week with a lot of bug fixes, wish-list implementations and even a successful User test. This week started out with a lot of things to fix and tweak to make a successful presentation on Friday (29th may),  so as usual we began with our sprint planning and got a good kick start into finishing the project. 
