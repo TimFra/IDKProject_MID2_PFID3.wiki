@@ -2,9 +2,7 @@
 
 ### Welcome
 
-We are a group of students from Malmö University which is located in the south of Sweden. 
-
-We are doing a final project in two courses, "Programming for Interaction: Android Developement" and "Methods for Interaction: Context", as part of our education in Interaction Design. 
+We are a group of students from Malmö University which is located in the south of Sweden. We are doing a final project in two courses, "Programming for Interaction: Android Developement" and "Methods for Interaction: Context", as part of our education in Interaction Design. 
 
 We have developed a concept called DrawStuff that is place specific to Malmö Universitys building "Niagara". DrawStuff is a multiplayer drawing game that includes the use of second screens, where the game is displayed on a public display while the players play the game on their smartphones (the second screens).
 
