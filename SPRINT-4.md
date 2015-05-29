@@ -6,7 +6,7 @@
 The game is place specific to Malmö Universitys building "Niagara". The concept includes the use of second screens, where the game is displayed on a public screen while the players play the game on their smartphones.
 
 ###Mobile application flow
-![](http://i.imgur.com/qo4UZoT.png)
+![](http://i.imgur.com/d7PMIIH.png)
 
 _This is an overview of all the steps in the mobile application._ 
 
