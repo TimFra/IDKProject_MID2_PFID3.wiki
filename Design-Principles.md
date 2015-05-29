@@ -2,25 +2,25 @@
 
 ## Design Principles
 
-**Playful**
+### **Playful**
 
 _By making the user experience playfulness and enjoyment, they are more prone to happiness._
 
 
 
-**Competitive**
+### **Competitive**
 
 _When we imply a sense of competition the user will feel more engaged with the product._
 
 
 
-**Interactive**
+### **Interactive**
 
 _By adding interactive components the user will feel submerged into the product._
 
 
 
-**Creative**
+### **Creative**
 
 _By allowing the user to freely make there own vision come true, they have the ability to create something wonderful._
 
