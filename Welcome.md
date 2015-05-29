@@ -2,6 +2,10 @@
 
 ### Welcome
 
-We are students at MAH (Malmö högskola) who are doing a project for our courses Pfi3 & Mi2, where we focus on sencondary screen-use (A bigger main screen & mobile screen as secondary).
+We are a group of students from Malmö University which is located in the south of Sweden. 
+
+We are doing a final project in two courses, "Programming for Interaction: Android Developement" and "Methods for Interaction: Context", as part of our education in Interaction Design. 
+
+We have developed a concept called DrawStuff that is place specific to Malmö Universitys building "Niagara". DrawStuff is a multiplayer drawing game that includes the use of second screens, where the game is displayed on a public display while the players play the game on their smartphones (the second screens).
 
 [![](http://i.imgur.com/FNj5z49.jpg)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Group-members-%26-group-contract)
