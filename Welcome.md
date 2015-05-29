@@ -7,3 +7,4 @@ We are a group of students from Malmö University which is located in the south 
 We have developed a concept called DrawStuff that is place specific to Malmö Universitys building "Niagara". DrawStuff is a multiplayer drawing game that includes the use of second screens, where the game is displayed on a public display while the players play the game on their smartphones (the second screens).
 
 [![](http://i.imgur.com/FNj5z49.jpg)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Group-members-%26-group-contract)
+The Dream Team from the left: Christian, Tim, Anton, Oliver, Nellie, Victoria & Amanda.
