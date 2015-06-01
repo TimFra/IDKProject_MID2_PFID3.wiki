@@ -1,9 +1,12 @@
 ![](https://camo.githubusercontent.com/91c12764acd4914535b00b6ebdc8e45313a46aa1/687474703a2f2f692e696d6775722e636f6d2f6f564c4735526a2e706e67)
-### Welcome to the IDKProject_MID2_PFID3 wiki!
+### Welcome!
 
 * Link to Eclipse project repo containing the code for the public screen: https://github.com/olivernilsson/publicScreen
 
+We are a group of students from Malmö University which is located in the south of Sweden. We are doing a five week long final project in two courses, "Programming for Interaction: Android Developement" and "Methods for Interaction Design: Context", as part of our education in Interaction Design.
 
-We are students at MAH (Malmö högskola) who are doing a project for our courses Pfi3 & Mi2, where we focus on sencondary screen-use (A bigger main screen & mobile screen as secondary).
+We have developed a concept called DrawStuff, a concept that is place specific to Malmö Universitys building "Niagara". DrawStuff is a multiplayer drawing game that includes the use of second screens, where the game is displayed on a public display while the players play the game on their smartphones (the second screens).
+
+Read more about our education here.
 
 [![](http://i.imgur.com/FNj5z49.jpg)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Group-members-%26-group-contract)
