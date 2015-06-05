@@ -2,6 +2,8 @@
 
 ##Concept Description
 
+_Watch our concept movie [here](https://www.youtube.com/watch?v=3h-Q9SU5HRM&feature=youtu.be)._
+
 Our concept revolves around the idea of a **digitalized Pictionary**. The idea is to have **one painter** and **multiple guessers**. 
 
 The painter will receive a word, which they will have to portray by drawing directly on their smartphone. At the same time the drawing will be shown on a public display for the guessers (and people who happen to be around) to see. From the moment the painter starts to draw, the other participants can start guessing. They will see the drawing come to life in real-time. Every answer will be shown on the public display as a scrolling list next to the drawing, and the right answer will be well announced on the screen. During the game, all the players can chat with each other as well.
