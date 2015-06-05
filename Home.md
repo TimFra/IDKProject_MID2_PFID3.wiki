@@ -11,5 +11,7 @@ We have developed a concept called **DrawStuff**, a concept that is _place speci
 
 _Read more about our education [here](http://edu.mah.se/sv/Program/TGIND)._
 
+_Watch a movie from our final sprint demo [here](https://www.youtube.com/watch?v=3h-Q9SU5HRM&feature=youtu.be)._
+
 [![](http://i.imgur.com/FNj5z49.jpg)](https://github.com/TimFra/IDKProject_MID2_PFID3/wiki/Group-members-%26-group-contract)
 _**Team Awesome** from the left: Christian, Tim, Anton, Oliver, Nellie, Victoria & Amanda._
